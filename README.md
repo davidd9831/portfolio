@@ -117,7 +117,7 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 - Measurements quoted on the page come from the CAD: weight posts 1.153 m either side of the pivot, and 1.525 m between the front and rear mock upright faces.
 
 ### About the torsion jig results charts
-- The two charts on `projects/torsion-jig.html` are inline SVG drawn from `TR_Testing.xlsx` (loading and unloading dial-indicator readings, plus the FEA values, at 10–175 lb). Each measured point is the average of the loading and unloading readings; the headline numbers compare the slopes of the least-squares lines (FEA vs measured: +2.0% at the front bulkhead corner, +0.1% at the left main hoop termination).
+- The two charts on `projects/torsion-jig.html` are inline SVG drawn from `TR_Testing.xlsx` (loading and unloading dial-indicator readings, plus the FEA values, at 10–175 lb). Each measured point is the average of the loading and unloading readings; the headline numbers compare the slopes of the least-squares lines (FEA vs measured: +1.8% at the front bulkhead corner, −0.2% at the left main hoop termination, using the averages from the test sheet).
 - If new test data comes in, send it to Claude to redraw the charts; the data table under them shows every number.
 
 ### Placeholders
