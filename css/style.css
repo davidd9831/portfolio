@@ -901,3 +901,7 @@ table.iter tr.group th { background: var(--panel); text-align: left; font-weight
 .about-grid .props { align-self: start; }
 @media (max-width: 1760px) { .doctabs .status span + span { display: none; } }
 @media (max-width: 1380px) { .doctabs a { padding-left: 10px; padding-right: 10px; } }
+
+/* "Work in progress" note on pages that are deliberately unfinished */
+.wip-note { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 24px; padding: 12px 14px; border: 1px solid #f4c7a8; border-left: 4px solid #f47230; border-radius: 6px; background: #fff6ef; color: #3a2a1f; font-size: 0.95rem; line-height: 1.5; }
+.wip-note .ico { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #c2410c; }
