@@ -37,7 +37,7 @@
     var steps = [
       [100, 'Loading Formula SAE EV…', 28],
       [450, 'Loading FTC Robotics…', 58],
-      [800, 'Loading other projects…', 86],
+      [800, 'Loading personal projects…', 86],
       [1120, 'Ready.', 100]
     ];
     var timers = [];
