@@ -1,0 +1,111 @@
+P-number,Component in the model,Description,Tier 1,Tier 2,Tier 3 value,Full kit
+P001,"Ceiling box (1.5 mm steel, powder coat) + power","Ceiling box 300 x 300 x 80, bent 1.5 mm steel, powder coat",1,1,1,1
+P001,Ceiling crossbar + 2 anchors,"Ceiling box 300 x 300 x 80, bent 1.5 mm steel, powder coat",1,1,1,1
+P002,"Mean Well PLN-100-48 (48 V, 96 W, Class 2)","LED supply Mean Well PLN-100-48: 48 V, 96 W, Class 2",1,1,1,1
+P003,DIN rail + fused terminal block (Phoenix UT 4-HESI) + PE + N,"Phoenix Contact UT 4-HESI fused terminal (2 A), PE and N terminals, DIN rail",1,1,1,1
+P004,"Wago 221-413 lever connectors x 3 (L, N, PE)","Wago 221-413 lever connectors (L, N, PE)",1,1,1,1
+"P005, P083, P084","Hang: stem cap, cord grips, safety cable (Dec 2)","Stem cap with safety-cable lug, 2 x M16 cord grips + locknut, safety cable kit",1,1,1,1
+P007,"Clamp collar Ø32 bore, face-mount + 2 x M5 clamp screws",Collar fixings: 3 x M4 x 16 ISO 7380 + washers,2,2,2,2
+P007,Collar-to-disc screws 3 x M4 x 16 button head from below + washers,Collar fixings: 3 x M4 x 16 ISO 7380 + washers,1,1,1,1
+P007,Disc-to-collar screws 3 x M4 x 16 + washers,Collar fixings: 3 x M4 x 16 ISO 7380 + washers,1,1,1,1
+P008,Cable ceiling anchor + Gripple adjuster,Ceiling anchor + Gripple adjuster,3,3,3,3
+P008,"Suspension cable: Ø1.5 wire rope, swage stud, nyloc",Ceiling anchor + Gripple adjuster,3,3,3,3
+P009,Crown post Ø8 M4 F-F (length = crown gap),"Crown post 8 mm M4 F-F (aluminium), length = crown gap",10,10,10,10
+P009,M4 x 10 SHCS + washer,"Crown post 8 mm M4 F-F (aluminium), length = crown gap",7,7,7,7
+P010,"Crown leaf (1 mm translucent PC, vein slots)","Crown leaf, 1 mm translucent PC (flame-rated), vein slots",55,55,55,55
+"P011, P012","Crown (frame, posts, 55 leaves, twigs)",Crown frame (3 mm aluminium) and twigs (3 mm rod),1,1,1,1
+P013,"MIRO 5 leaf 0.5 mm (laser cut, hemmed)","MIRO 5 mirror leaf, 0.5 mm, laser cut, hemmed",69,69,69,69
+P015,"Wedge seats (69 unique, MJF PA12)","Wedge seats (69 unique, MJF PA12 or tuned PETG), engraved IDs",1,1,1,1
+P016,Seat fixing: M4 heat-set insert + 2 x 8 dowel,Seat screw M4 x 16 (M4 x 20 where it clamps a splice) + washer,69,69,69,69
+P016,Seat screw under a splice: M4 x 20 SHCS + washer,Seat screw M4 x 16 (M4 x 20 where it clamps a splice) + washer,2,2,2,2
+P016,Seat screw: M4 x 16 SHCS + washer,Seat screw M4 x 16 (M4 x 20 where it clamps a splice) + washer,67,67,67,67
+P017,Leaf spine 1.5 mm 5052 + 2 x PEM FH-M3-12,Leaf spine 1.5 mm 5052 + 2 x PEM FH-M3-12,69,69,69,69
+P017,M3 nyloc nut x 2 (in the seat pockets),Leaf spine 1.5 mm 5052 + 2 x PEM FH-M3-12,69,69,69,69
+P018-P021,"Spider plate (5 mm 5052, nested pieces, black powder coat)","Spider plate, 5 mm 5052: 13 arms, hub ring, 6 rim arcs, 32 splices",1,1,1,1
+P022,Splice bolt M4 x 12 button head + nyloc,"Splice fasteners: M4 x 12 button heads + nylocs, PEM FH-M4-15 studs",4,4,4,4
+P022,Splice bolts 4 x M4 x 12 button head + nyloc,"Splice fasteners: M4 x 12 button heads + nylocs, PEM FH-M4-15 studs",30,30,30,30
+P022,Splice stud PEM FH-M4-15 + nyloc (flush under a seat),"Splice fasteners: M4 x 12 button heads + nylocs, PEM FH-M4-15 studs",4,4,4,4
+P023,M3 x 8 SHCS + washer,Uplight ring bolt M3 x 8 + washer,13,13,13,13
+"P023, P024","Uplight (ring + 10 modules, ~15 W)",Uplight ring (3 mm 5052) + 10 modules,1,1,1,1
+P024,"Uplight module: LUXEON C 2700 K star, bare (wide wash)",Uplight module: LUXEON C 2700 K / 90 CRI on a 20 mm star,10,10,10,10
+"P025, P032, P006","Hub (disc, tray, stem, collars, hangers)","Hub disc 332 x 8 (6061), driver tray 200 x 24 (spun), stem 32 x 2 tube",1,1,1,1
+P026,"Wedge pucks (69 unique, saw-cut 6061 bar)","Wedge pucks (69 unique), 20 mm 6061 bar, saw-cut to each LED's tilt",1,1,1,1
+P027,Puck screw: M3 x 10 SHCS,Puck screw M3 x 10 SHCS (from below),69,69,69,69
+P028,LUXEON C L1C1-3090000000000,Lumileds LUXEON C 3000 K / 90 CRI (L1C1-3090000000000),69,69,69,69
+P028,MCPCB star 20 mm (aluminium),Lumileds LUXEON C 3000 K / 90 CRI (L1C1-3090000000000),69,69,69,69
+P029,M2 x 5 pan head screw x 2,Star screws 2 x M2 x 5,69,69,69,69
+P029,Thermal pad 0.25 mm,Star screws 2 x M2 x 5,69,69,69,69
+P030,Carclo 10003 optic 20 mm narrow spot,Carclo 10003 20 mm narrow-spot optic,69,69,69,69
+P031,Carclo 10734 holder 20 mm,Carclo 10734 20 mm optic holder,69,69,69,69
+P032,Tray screw M3 x 8 button head (from below),Tray screw M3 x 8 button head (from below),6,6,6,6
+P033,Rosette hanger: M-F standoff Ø8 x 24 + M4 x 16 from below,Rosette hanger: M-F standoff 8 x 24 + M4 x 16 from below,4,4,4,4
+P034,TI LM3414HV buck LED driver (PSOP-8) (vendor model),TI LM3414HV buck LED driver,7,0,0,0
+P034,"Tier 1 board: 7 x LM3414HV constant-current bucks (Ø190, 2-layer)",TI LM3414HV buck LED driver,1,0,0,0
+P035,"Mated plug: JST PHDR-24VS housing (stand-in, 10.5 mm mated height)",String plug housing JST PHDR-24VS (mated),6,6,6,6
+P035,"String plug: 2 x 12, 2 mm (JST PHD B24B-PHDSS footprint) (vendor model)","String header JST PHD B24B-PHDSS (2 x 12, 2 mm)",6,6,6,6
+"P035-P038, P056, P057, P081","Wiring (harness bundles, indicative routing)",Harnesses (indicative routing),1,1,1,1
+P036,"Pigtails 26 AWG PTFE (red, black)",LED pigtails 26 AWG PTFE,69,69,69,69
+P037,Molex Micro-Fit 3.0 4-pin header (stand-in),Power in: Molex Micro-Fit 3.0 4-pin right-angle header,1,1,1,1
+P038,JST PH 2-pin (uplight) (vendor model),Uplight header JST B2B-PH-K,1,1,1,1
+P038,"Mated plug: JST PHR-2 housing (stand-in, 10.0 mm mated height)",Uplight plug housing JST PHR-2 (mated),1,1,1,1
+P039,Snap bushing 7 mm / 4 mm,Snap bushing 7 / 4 mm,0,3,3,6
+"P040, P043","Rosette (spun shell, 39 leaves, medallion)",Rosette shell (spun 3 mm) and medallion cup,1,1,1,1
+P041,Rosette leaf A (tab-and-twist),"Rosette leaf, 1.5 mm aluminium, tab-and-twist",5,5,5,5
+P041,Rosette leaf B (tab-and-twist),"Rosette leaf, 1.5 mm aluminium, tab-and-twist",12,12,12,12
+P041,Rosette leaf C (tab-and-twist),"Rosette leaf, 1.5 mm aluminium, tab-and-twist",22,22,22,22
+"P043, P055",Medallion (VL53L8CX + OPT3001 behind windows),Medallion cup with IR-pass and opal windows,1,1,1,1
+P044,Bourns SRN4018 inductor (vendor model),Tier 2 board component (board BOM),0,1,7,7
+P044,Bourns SRN6045TA power inductor (vendor model),Tier 2 board component (board BOM),7,8,8,8
+P044,Capacitor 0603 (vendor model),Tier 2 board component (board BOM),0,33,48,51
+P044,Capacitor 0805 (vendor model),Tier 2 board component (board BOM),6,8,14,14
+P044,LDO 3.3 V 300 mA (SOT-23) (vendor model),Tier 2 board component (board BOM),0,3,6,9
+P044,NXP SC16IS752 dual UART (TSSOP-28) (vendor model),Tier 2 board component (board BOM),0,1,1,1
+P044,Resistor 0603 (vendor model),Tier 2 board component (board BOM),6,33,33,33
+P044,ST LIS2DW12 accelerometer (LGA-12) (vendor model),Tier 2 board component (board BOM),0,1,1,1
+P044,Schottky / TVS (SMA) (vendor model),Tier 2 board component (board BOM),0,1,4,4
+P044,Service button TL3342 (vendor model),Tier 2 board component (board BOM),0,1,1,1
+P044,Status LED 0603 (vendor model),Tier 2 board component (board BOM),0,1,4,4
+P044,TI LMR36015 48 V -> 5 V buck (vendor model),Tier 2 board component (board BOM),0,1,4,4
+P044,TI TCA9535 I/O expander (TSSOP-24) (vendor model),Tier 2 board component (board BOM),0,1,1,1
+P044,TI THVD1450 RS-485 (SOIC-8) (vendor model),Tier 2 board component (board BOM),0,1,4,4
+P044,"Tier 2 board: controller + per-LED drivers (Ø190, 4-layer)",Tier 2 board component (board BOM),0,1,1,1
+P046,TI TPS92520-Q1 dual buck (HTSSOP-32) (vendor model),TI TPS92520-Q1 dual buck LED driver,0,4,4,4
+P047,TI TPS92662A-Q1 matrix manager (HTQFP-48) (vendor model),TI TPS92662A-Q1 matrix manager,0,6,6,6
+P048,Dual-band flex antenna (Molex 146153 class) + U.FL,Dual-band flex antenna (Molex 146153 class) + U.FL lead,0,1,1,1
+P049,Hi-Link HLK-LD2450 24 GHz tracking radar,Hi-Link HLK-LD2450 24 GHz radar,0,3,3,3
+P050,"Melexis MLX90640ESF-BAB thermal array 32 x 24, 110 deg","Melexis MLX90640ESF-BAB thermal array, 110 x 75 deg",0,3,3,3
+"P051, P052",Medallion board (Ø68),Medallion board (custom 68 mm): VL53L8CX + OPT3001,0,1,1,1
+P051,"ST VL53L8CX 8 x 8 ToF, 65 deg","Down ToF ST VL53L8CX (bare, on the medallion board)",0,1,1,1
+P052,TI OPT3001 ambient light sensor,TI OPT3001 ambient light sensor,0,1,1,1
+P054,Big pod (radar + thermal; + ToF in the full kit),Pod neck screw M3 x 6 button head,0,3,3,3
+P054,Big pod board (custom 48 x 26),Pod neck screw M3 x 6 button head,0,3,3,3
+P054,M3 heat-set insert 4.0 x 4.5,Pod neck screw M3 x 6 button head,0,6,6,12
+P054,"M3 x 6 button head, black",Pod neck screw M3 x 6 button head,0,6,6,12
+"P056, P057, P081",JST GH 4-pin vertical (BM04B-GHS-TBT) (vendor model),"JST GH 4-pin socket (pod, medallion, turret cables)",0,11,11,11
+P058,"ST VL53L7CX 8 x 8 ToF, 90 deg","Wide ToF ST VL53L7CX (bare, on the pod board)",0,3,3,6
+P059,"Small pod (ToF, full kit)",Small pod board (custom 22 x 22),0,0,0,3
+P059,Small pod board (custom 22 x 22),Small pod board (custom 22 x 22),0,0,0,3
+P061-P082,Turrets (Tier 3 add-on): 3 x pan/tilt spot on printed saddles,"Turrets (Tier 3 add-on), 3 per fixture",0,0,1,1
+P062,M3 heat-set insert (saddle),Saddle insert M3 heat-set,0,0,9,9
+"P063, P065, P067, P068","Turret base (passive: cup, fixed gear, pan bearing, slip-ring stator)","Turret base: cup, fixed gear, pan bearing, slip-ring stator",0,0,3,3
+P064,M3 x 6 countersunk socket screw,Cup screw M3 x 6 countersunk,0,0,9,9
+P066,Pan pinion m0.5 12T (brass),Pan pinion m0.5 12T,0,0,3,3
+P067,Bearing 6803ZZ (17 x 26 x 5),Pan bearing 6803ZZ,0,0,3,3
+P069-P071,"Turret stage (pans: yoke, steppers, stage board, encoder)","Turret stage: yoke, steppers, encoder",0,0,3,3
+P070,Pan stepper: 10BY 10 mm PM + N20 gearbox 1:30,Pan stepper 10BY + N20 1:30,0,0,3,3
+P071,Tilt stepper: 10BY 10 mm PM + N20 gearbox 1:10,Tilt stepper 10BY + N20 1:10,0,0,3,3
+"P072-P076, P079, P080","Turret head (tilts: LED body, worm wheel, trunnion, magnet, LED + optic)","Turret head: LED body, worm wheel, trunnion, magnet, LED + optic",0,0,3,3
+P073,Worm m0.5 single start (brass),Worm m0.5 single start,0,0,3,3
+P074,Bearing 683ZZ (3 x 7 x 3),Tilt bearing 683ZZ,0,0,6,6
+P075,E-clip DIN 6799 for 3 mm,E-clip DIN 6799 3 mm,0,0,6,6
+P076,AS5600 encoder board,Tilt encoder board (AS5600),0,0,3,3
+P076,ams OSRAM AS5600-ASOT magnetic encoder (SOIC-8) (vendor model),Tilt encoder chip ams OSRAM AS5600-ASOT,0,0,3,3
+P077,TI DRV5032 Hall switch (SOT-23) (vendor model),Pan home: TI DRV5032 Hall switch,0,0,3,3
+P078,ADI Trinamic TMC2209 stepper driver (QFN-28) (vendor model),Turret stage board part: ADI Trinamic TMC2209 stepper driver,0,0,6,6
+P078,Diodes AL8860 LED buck driver (MSOP-8-EP) (vendor model),Turret stage board part: Diodes AL8860 LED buck,0,0,3,3
+P078,ST STM32G031F8P6 MCU (TSSOP-20) (vendor model),Turret stage board part: ST STM32G031 MCU,0,0,3,3
+P078,"Turret stage board (STM32G031, 2 x TMC2209, AL8860, THVD1450, LMR36015)","Turret stage board: STM32G031, 2 x TMC2209, AL8860, THVD1450, LMR36015",0,0,3,3
+P082,M2 x 3 pan head screw,Small screw M2 x 4,0,3,3,9
+P082,M2 x 4 pan head screw,Small screw M2 x 4,0,9,9,9
+P082,M2 x 4 pan head screw (1),Small screw M2 x 4,0,0,6,6
+P085,"Puck dowel: ISO 8734 Ø2 x 12 (press fit in the disc, slip in the puck)",Puck dowel ISO 8734 2 x 12 (anti-rotation),69,69,69,69

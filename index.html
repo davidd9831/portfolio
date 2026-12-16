@@ -60,7 +60,7 @@
       <!-- Projects -->
       <div class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" tabindex="0">
         <div class="pj-bar">
-          <p class="pj-intro"><strong>CAD, robotics, and design.</strong> I’m a mechanical engineering student at Texas A&amp;M. Click a project to open it.</p>
+          <p class="pj-intro"><strong>Mechanical design, FSAE, and manufacturing.</strong> I’m a mechanical engineering student at Texas A&amp;M. Click a project to open it.</p>
           <div class="pj-contact">
             <a class="btn" href="mailto:davidd22@tamu.edu"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>Email</a>
             <a class="btn" href="https://www.linkedin.com/in/daviddwyer" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg>LinkedIn</a>
@@ -70,6 +70,7 @@
           <div class="qf" role="group" aria-label="Show projects from">
             <span class="qf-label">Show</span>
             <button type="button" data-filter="all" aria-pressed="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg>All</button>
+            <button type="button" data-filter="ongoing" aria-pressed="false"><span class="qf-dot" aria-hidden="true"></span>In progress</button>
             <button type="button" data-filter="fsae" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Formula SAE EV</button>
             <button type="button" data-filter="ftc" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>FTC Robotics</button>
             <button type="button" data-filter="personal" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Personal projects</button>
@@ -78,13 +79,31 @@
           <label class="search"><span class="sr-only">Filter projects by name</span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><input id="project-search" type="search" placeholder="Filter by name" autocomplete="off" spellcheck="false"></label>
         </div>
         <ul class="docgrid">
+        <li data-team="fsae" data-status="ongoing" data-pinned data-keywords="ame26 chassis build welding jig tig mig steel tube frame hoops fsae texas a&m formula in progress current ongoing">
+          <a class="doc" href="projects/chassis.html" data-title="Building the Chassis!" data-summary="Building the AME26 steel tube chassis. So far: assembling and TIG welding the laser-cut welding jig. The full frame gets welded on it from January 2027." data-role="Welding jig assembly and TIG welding" aria-describedby="sum-chassis">
+            <span class="doc-file">ame26-chassis-build</span>
+            <span class="doc-thumb"><img src="assets/img/placeholder-chassis.svg" alt="" width="800" height="600" loading="lazy"><span class="doc-pin" title="Pinned: my most recent work"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>Pinned</span><span class="doc-badge" title="Formula SAE EV"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg></span></span>
+            <span class="doc-title">Building the Chassis!</span>
+            <span class="doc-meta">Formula SAE EV <span class="status-chip"><span class="dot" aria-hidden="true"></span>In progress</span></span>
+            <span class="sr-only" id="sum-chassis">Formula SAE EV. In progress. Building the AME26 steel tube chassis. So far: assembling and TIG welding the laser-cut welding jig. The full frame gets welded on it from January 2027.</span>
+          </a>
+        </li>
         <li data-team="fsae" data-keywords="solidworks torsion torsional rigidity stiffness test jig fixture fea chassis ame26 fsae texas a&m formula">
-          <a class="doc" href="projects/torsion-jig.html" data-title="Torsional rigidity test jig" data-summary="A jig that measures how stiff the AME26 chassis is in torsion, to check the team’s FEA. The rear is anchored into concrete; the front rolls on a center pivot with lever arms that take weights. Designed from scratch in SolidWorks." data-role="Designer, chassis subteam apprentice" aria-describedby="sum-torsion-jig">
+          <a class="doc" href="projects/torsion-jig.html" data-title="Torsional rigidity test jig" data-summary="A jig that measures how stiff a chassis is in torsion, to check the team’s FEA. Designed from scratch in SolidWorks, built and tested: the FEA matched the measured frame to within 2%." data-role="Designer, chassis subteam apprentice" aria-describedby="sum-torsion-jig">
             <span class="doc-file">ame26-tr-jig</span>
             <span class="doc-thumb plate"><img src="assets/img/torsion-jig.webp" alt="" width="1000" height="750" loading="lazy"><span class="doc-3d" title="Includes a 3D model you can rotate">3D</span><span class="doc-badge" title="Formula SAE EV"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg></span></span>
             <span class="doc-title">Torsional rigidity test jig</span>
             <span class="doc-meta">Formula SAE EV</span>
-            <span class="sr-only" id="sum-torsion-jig">Formula SAE EV. A jig that measures how stiff the AME26 chassis is in torsion, to check the team’s FEA. The rear is anchored into concrete; the front rolls on a center pivot with lever arms that take weights. Designed from scratch in SolidWorks. Includes a 3D model you can rotate.</span>
+            <span class="sr-only" id="sum-torsion-jig">Formula SAE EV. A jig that measures how stiff a chassis is in torsion, to check the team’s FEA. Designed from scratch in SolidWorks, built and tested: the FEA matched the measured frame to within 2%. Includes a 3D model you can rotate.</span>
+          </a>
+        </li>
+        <li data-team="fsae" data-status="ongoing" data-keywords="solidworks cart drivetrain wheels brakes mounting group project fsae texas a&m formula in progress current ongoing">
+          <a class="doc" href="projects/competition-cart.html" data-title="Competition cart" data-summary="A group-designed cart rated for about 500–600 lb. I own the drivetrain: wheel selection, mounting and braking. Design frozen; drawings and BOM under way for a spring 2027 build." data-role="Drivetrain lead" aria-describedby="sum-competition-cart">
+            <span class="doc-file">fsae-cart</span>
+            <span class="doc-thumb"><img src="assets/img/placeholder-cart.svg" alt="" width="800" height="600" loading="lazy"><span class="doc-badge" title="Formula SAE EV"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg></span></span>
+            <span class="doc-title">Competition cart</span>
+            <span class="doc-meta">Formula SAE EV <span class="status-chip"><span class="dot" aria-hidden="true"></span>In progress</span></span>
+            <span class="sr-only" id="sum-competition-cart">Formula SAE EV. In progress. A group-designed cart rated for about 500–600 lb. I own the drivetrain: wheel selection, mounting and braking. Design frozen; drawings and BOM under way for a spring 2027 build.</span>
           </a>
         </li>
         <li data-team="fsae" data-keywords="fusion 360 fea brakes pedal fsae texas a&m chassis formula">
@@ -94,6 +113,24 @@
             <span class="doc-title">Brake pedal assembly</span>
             <span class="doc-meta">Formula SAE EV</span>
             <span class="sr-only" id="sum-fsae-brake-pedal">Formula SAE EV. A floor-pivot steel pedal with a ~6:1 ratio, a balance bar that slides in a slot in the pedal, twin master cylinders, a mechanical over-travel stop, BOTS switch and line-pressure sensor. Checked with FEA against the 2,000 N rules load. Includes a 3D model you can rotate.</span>
+          </a>
+        </li>
+        <li data-team="personal" data-keywords="autodesk fusion lighting light fixture chandelier canopy la28 olympics instructables contest parametric optics leds sensors product design personal">
+          <a class="doc" href="projects/canopy.html" data-title="Canopy: a ceiling light that lights only the seats in use" data-summary="One pendant fixture whose 61 mirror leaves fold the light from 69 LEDs onto the tables, lighting only the seats in use. 62% less energy than even lighting. Fully parametric Fusion model, designed for the LA28-themed Autodesk contest." data-role="Designer" aria-describedby="sum-canopy">
+            <span class="doc-file">canopy-v3</span>
+            <span class="doc-thumb"><img src="assets/img/canopy-01-cover-room-dusk.webp" alt="" width="1266" height="950" loading="lazy"><span class="doc-badge" title="Personal projects"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg></span></span>
+            <span class="doc-title">Canopy: a ceiling light that lights only the seats in use</span>
+            <span class="doc-meta">Personal project · Autodesk LA28 contest</span>
+            <span class="sr-only" id="sum-canopy">Personal project · Autodesk LA28 contest. One pendant fixture whose 61 mirror leaves fold the light from 69 LEDs onto the tables, lighting only the seats in use. 62% less energy than even lighting. Fully parametric Fusion model, designed for the LA28-themed Autodesk contest.</span>
+          </a>
+        </li>
+        <li data-team="personal" data-status="ongoing" data-keywords="fabrication drivetrain tuning engine kart in progress current ongoing governor flywheel carburetor personal">
+          <a class="doc" href="projects/go-kart.html" data-title="Custom go-kart" data-summary="Frame, drivetrain, steering, electrical and safety systems, plus an engine rebuild under way for a 55–60 mph target: governor removed, billet flywheel and rod, new valve springs, upgraded carb." data-role="Lead builder and designer" aria-describedby="sum-go-kart">
+            <span class="doc-file">go-kart</span>
+            <span class="doc-thumb"><img src="assets/img/kart-1.webp" alt="" width="1600" height="1200" loading="lazy"><span class="doc-badge" title="Personal projects"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg></span></span>
+            <span class="doc-title">Custom go-kart</span>
+            <span class="doc-meta">Personal project <span class="status-chip"><span class="dot" aria-hidden="true"></span>In progress</span></span>
+            <span class="sr-only" id="sum-go-kart">Personal project. In progress. Frame, drivetrain, steering, electrical and safety systems, plus an engine rebuild under way for a 55–60 mph target: governor removed, billet flywheel and rod, new valve springs, upgraded carb.</span>
           </a>
         </li>
         <li data-team="ftc" data-keywords="onshape cnc carbon fiber flywheel turret decode robot first tech challenge">
@@ -112,15 +149,6 @@
             <span class="doc-title">HawkBot: our first fully custom chassis</span>
             <span class="doc-meta">FTC Robotics, 2024–25</span>
             <span class="sr-only" id="sum-hawkbot">FTC Robotics, 2024–25. Went from a kit-based prototype to a CNC-machined carbon fiber and polycarbonate robot in one season. Includes a 3D model you can rotate.</span>
-          </a>
-        </li>
-        <li data-team="personal" data-keywords="fabrication drivetrain tuning engine kart governor flywheel carburetor personal">
-          <a class="doc" href="projects/go-kart.html" data-title="Custom go-kart, built to 50 mph" data-summary="Frame, drivetrain, steering, electrical and safety systems, plus an engine rebuild: governor removed, billet flywheel and rod, new lift springs, upgraded carb." data-role="Lead builder and designer" aria-describedby="sum-go-kart">
-            <span class="doc-file">go-kart</span>
-            <span class="doc-thumb"><img src="assets/img/kart-1.webp" alt="" width="1600" height="1200" loading="lazy"><span class="doc-badge" title="Personal projects"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg></span></span>
-            <span class="doc-title">Custom go-kart, built to 50 mph</span>
-            <span class="doc-meta">Personal project</span>
-            <span class="sr-only" id="sum-go-kart">Personal project. Frame, drivetrain, steering, electrical and safety systems, plus an engine rebuild: governor removed, billet flywheel and rod, new lift springs, upgraded carb.</span>
           </a>
         </li>
         <li data-team="other" data-keywords="cad project management construction volunteers boy scouts troop 838">
@@ -142,17 +170,18 @@
         <div class="about-grid">
           <div>
             <h2>About me</h2>
-            <p class="about-lead">I’m David Dwyer, a mechanical engineering student who designs competition robots, machines carbon fiber, and builds things that move. I was Design Lead for two FIRST Tech Challenge teams, where our robots were made mostly from parts we designed and manufactured ourselves. I’m now an apprentice on the Texas A&amp;M Formula SAE EV chassis subteam, where I designed a test jig to measure the torsional stiffness of the AME26 chassis. I joined after designing a brake pedal assembly for the subteam’s design challenge.</p>
+            <p class="about-lead">I’m David Dwyer, a mechanical engineering student at Texas A&amp;M and an apprentice on the Formula SAE EV chassis subteam. I designed the jig the team uses to measure chassis torsional stiffness; in its first test, the FEA matched the measured frame to within 2%. I’m now helping build the AME26 chassis, starting with assembling and TIG welding its welding jig, and I own the drivetrain on the team’s competition cart. I design parts to be made: 330+ custom parts and about 705 hours of my own CAD so far, from an FSAE brake pedal to Canopy, a parametric light fixture I designed in Fusion for an LA28-themed Autodesk contest. Before college, I was Design Lead for two FIRST Tech Challenge robotics teams, where our robots were made mostly from parts we designed and machined ourselves.</p>
             <p class="muted">Mechanical Engineering, Texas A&amp;M. Based in College Station and Dallas, Texas.</p>
-            <p><a class="btn btn-blue" href="projects/torsion-jig.html">Open the torsion jig project</a></p>
+            <p><a class="btn btn-blue" href="projects/chassis.html">See the chassis build</a> <a class="btn" href="projects/torsion-jig.html">Torsion jig results</a></p>
           </div>
           <table class="props">
             <caption>By the numbers</caption>
             <tbody>
-              <tr><th scope="row">Custom parts across 3 competition robots</th><td>220+</td></tr>
-              <tr><th scope="row">Team CAD hours across the last two seasons</th><td>~470</td></tr>
-              <tr><th scope="row">1st Place Design Awards</th><td>2025, 2026</td></tr>
-              <tr><th scope="row">Teams worldwide using our open-source chassis</th><td>12+</td></tr>
+              <tr><th scope="row">Custom parts designed (FSAE, FTC and personal)</th><td>330+</td></tr>
+              <tr><th scope="row">Hours of my own CAD</th><td>~705</td></tr>
+              <tr><th scope="row">FEA vs measured stiffness on my torsion jig</th><td>within 2%</td></tr>
+              <tr><th scope="row">1st Place Design Awards (FTC)</th><td>2025, 2026</td></tr>
+              <tr><th scope="row">Teams worldwide using our open-source FTC chassis</th><td>12+</td></tr>
             </tbody>
           </table>
         </div>
@@ -160,7 +189,7 @@
           <div>
             <h2>Leadership</h2>
             <ul class="rows">
-              <li><span class="when">2026–now</span><div><b>Apprentice, Texas A&amp;M Formula SAE EV</b><span class="desc">Chassis subteam. Designed the torsional rigidity test jig for the AME26 chassis.</span></div></li>
+              <li><span class="when">2026–now</span><div><b>Apprentice, Texas A&amp;M Formula SAE EV</b><span class="desc">Chassis subteam. Designed and tested the torsional rigidity jig, helping build the AME26 chassis, and leading the drivetrain on the competition cart.</span></div></li>
               <li><span class="when">2024–2026</span><div><b>Team Captain &amp; Design Lead, FIRST Tech Challenge</b><span class="desc">Teams 6832 Iron Reign &amp; 3734 Iron Giant. Led a 15-member team to Regional and State Championships by coordinating the design, build, and programming sub-teams.</span></div></li>
               <li><span class="when">2022–2024</span><div><b>Member, FIRST Tech Challenge</b><span class="desc">CAD, design and build.</span></div></li>
               <li><span class="when">2025–now</span><div><b>Pool Technician &amp; Shift Leader, Glen Cove Swim Club</b><span class="desc">Maintained filtration and chemical systems, reducing facility downtime by 20%. Named Rookie Lifeguard of the Year (2025).</span></div></li>
@@ -187,31 +216,42 @@
             <h2><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>CAD / CAM</h2>
             <ul>
               <li>SolidWorks (CSWA certified), Onshape, Fusion 360</li>
+              <li>Parametric modeling: user parameters, configurations, Fusion API</li>
+              <li>Large multi-subsystem assemblies with interference checks</li>
+              <li>Drawings, bills of materials and cost estimates</li>
+              <li>Fusion 360 CAM toolpaths; design for manufacturing</li>
+              <li>Rendering in Fusion and Blender</li>
+            </ul>
+          </section>
+          <section class="skill">
+            <h2><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg>Analysis &amp; testing</h2>
+            <ul>
               <li>Static FEA (Fusion 360)</li>
-              <li>Large multi-subsystem assemblies</li>
-              <li>Fusion 360 CAM toolpaths</li>
-              <li>Design for manufacturing</li>
-              <li>Blender rendering and animation</li>
+              <li>Correlating FEA with physical test data</li>
+              <li>Test fixture design and dial-indicator measurement</li>
+              <li>Hand calcs: load paths, safety factors, hang and cable loads</li>
+              <li>Optical and lighting simulation</li>
+              <li>Test data analysis and charts (Excel)</li>
             </ul>
           </section>
           <section class="skill">
             <h2><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mill"></use></svg>Fabrication</h2>
             <ul>
+              <li>TIG welding; steel tube frame and fixture assembly</li>
               <li>CNC milling (carbon fiber, polycarbonate)</li>
               <li>3D printing (PLA, nylon, TPU)</li>
-              <li>Carbon fiber layup</li>
-              <li>Aluminum fabrication</li>
-              <li>Hand and power tools, assembly</li>
+              <li>Carbon fiber layup; aluminum fabrication</li>
+              <li>Small-engine rebuilds and tuning</li>
             </ul>
           </section>
           <section class="skill">
             <h2><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Systems &amp; software</h2>
             <ul>
-              <li>Drivetrains: mecanum, tank, swerve</li>
-              <li>Flywheels, linear slides, intakes</li>
-              <li>Sensor integration and system schematics</li>
+              <li>Vehicle systems: brakes, pedal boxes, wheels and mounting</li>
+              <li>Drivetrains: tank, mecanum, swerve</li>
+              <li>LED, sensor and electronics integration</li>
               <li>Java, Python</li>
-              <li>Technical presentations</li>
+              <li>Technical writing and presentations</li>
             </ul>
           </section>
         </div>
@@ -222,7 +262,7 @@
         <div class="contact-panel">
           <div>
             <p class="big">Let’s build something.</p>
-            <p>I’m looking for engineering internships in mechanical design, manufacturing, and robotics.</p>
+            <p>I’m looking for engineering internships in mechanical design, manufacturing, and testing.</p>
             <p class="muted"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg> Dallas, TX and College Station, TX</p>
           </div>
           <ul class="contact-list">
@@ -239,7 +279,7 @@
 
 <nav class="doctabs" aria-label="Pages">
   <ul>
-    <li><a href="index.html" aria-current="page"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg>Welcome</a></li><li><a href="projects/torsion-jig.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Torsion jig</a></li><li><a href="projects/fsae-brake-pedal.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Brake pedal</a></li><li><a href="projects/scorpius.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>Scorpius</a></li><li><a href="projects/hawkbot.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>HawkBot</a></li><li><a href="projects/go-kart.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg>Go-kart</a></li><li><a href="projects/eagle-scout.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg>Eagle Scout</a></li>
+    <li><a href="index.html" aria-current="page"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg>Welcome</a></li><li><a href="projects/chassis.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Chassis</a></li><li><a href="projects/torsion-jig.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Torsion jig</a></li><li><a href="projects/competition-cart.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Comp. cart</a></li><li><a href="projects/fsae-brake-pedal.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Brake pedal</a></li><li><a href="projects/canopy.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Canopy</a></li><li><a href="projects/go-kart.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Go-kart</a></li><li><a href="projects/scorpius.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>Scorpius</a></li><li><a href="projects/hawkbot.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>HawkBot</a></li><li><a href="projects/eagle-scout.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg>Eagle Scout</a></li>
   </ul>
   <div class="status"><span><span class="dot" aria-hidden="true"></span>Looking for engineering internships</span><span>Mechanical Engineering, Texas A&amp;M</span></div>
 </nav>
@@ -277,7 +317,7 @@
         <div class="sheet-main">
           <div class="sheet-title">
             <p class="name">David Dwyer</p>
-            <p class="tag">CAD, robotics, and design.</p>
+            <p class="tag">Mechanical design, FSAE, and manufacturing.</p>
             <p class="sheet-status">Starting…</p>
             <div class="sheet-bar"><span></span></div>
           </div>

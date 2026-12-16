@@ -1,0 +1,18 @@
+material,group,mass_all_kg,mass_hanging_kg,factor_world,factor_spec,kgco2e_world,kgco2e_spec,source
+Aluminum 6061,Aluminium,10.186,8.86,13.1,1.9,133.44,19.35,"ICE v3 aluminium general, worldwide"
+Aluminum 5052,Aluminium,6.731,6.731,13.1,1.9,88.18,12.79,"ICE v3 aluminium general, worldwide"
+Stainless Steel 17-4 PH,Stainless steel,4.752,1.32,6.15,6.15,29.22,29.22,ICE V2 / ISSF stainless 304 (proxy for 17-4 PH)
+Polycarbonate,Plastics,1.365,1.365,5.4,5.4,7.37,7.37,Carbonfact average for PC
+Aluminum 1100-H14 (MIRO leaves),Aluminium,1.149,1.149,13.1,13.1,15.05,15.05,ICE v3 worldwide; high-purity mirror sheet stays primary
+Nylon 12 (MJF PA12),Plastics,1.081,1.021,25.4,25.4,27.46,27.46,Carbonfact PA12 average (high; includes fibre processing)
+Acrylic (PMMA optics),Plastics,0.175,0.175,15.4,15.4,2.69,2.69,EPiC 2019 PMMA (via MDPI 2021)
+ABS,Plastics,0.126,0.119,5.4,5.4,0.68,0.68,proxy: PC value
+Aluminum AlSi10Mg,Aluminium,0.108,0.108,13.1,13.1,1.41,1.41,"ICE v3 worldwide (printed, kept primary)"
+Zinc,Other metals,0.081,0.0,13.1,13.1,1.06,1.06,proxy: aluminium world value (conservative)
+Brass,Other metals,0.077,0.077,13.1,13.1,1.01,1.01,proxy: aluminium world value (conservative)
+"PVC, flexible",Plastics,0.064,0.064,5.4,5.4,0.35,0.35,proxy: PC value
+Steel,Other metals,0.061,0.061,13.1,13.1,0.8,0.8,proxy: aluminium world value (conservative)
+Silicone rubber,Plastics,0.028,0.028,5.4,5.4,0.15,0.15,proxy: PC value
+Acetal,Plastics,0.01,0.01,5.4,5.4,0.05,0.05,proxy: PC value
+Bronze,Other metals,0.008,0.008,13.1,13.1,0.1,0.1,proxy: aluminium world value (conservative)
+Copper,Other metals,0.001,0.001,13.1,13.1,0.01,0.01,proxy: aluminium world value (conservative)

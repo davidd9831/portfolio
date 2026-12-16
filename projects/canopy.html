@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canopy: a Ceiling Light That Lights Only the Seats in Use | David Dwyer</title>
+  <meta name="description" content="Canopy, a sensing mirror-leaf pendant light for shared public rooms, designed in Autodesk Fusion for the LA28-themed Instructables × Autodesk contest: one ceiling box, 61 aimed leaves, light only where people sit.">
+  <meta property="og:title" content="Canopy: a Ceiling Light That Lights Only the Seats in Use | David Dwyer">
+  <meta property="og:description" content="Canopy, a sensing mirror-leaf pendant light for shared public rooms, designed in Autodesk Fusion for the LA28-themed Instructables × Autodesk contest: one ceiling box, 61 aimed leaves, light only where people sit.">
+  <meta property="og:image" content="../assets/img/canopy-01-cover-room-dusk.webp">
+  <meta name="theme-color" content="#e8ebee">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231c2126'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23ffffff'>DD</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-doc">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h5v-6h3v6h5V9.5"/></symbol><symbol id="i-resume" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6M9 8.5h2.5"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5c.6-1.7 1.8-2.6 3.2-2.6s2.6.9 3.2 2.6"/><path d="M14.5 10h4M14.5 13.5h3"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.6 2.3c-.8.4-1.2 1-1.2 1.9v.4"/><path d="M12 16.9v.2"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M2.5 15.5h2M9.3 15.5h5.9M20 15.5h1.5"/><path d="M3.5 13.2 7 11h3.5l1.6-2.3h2l1.4 2.3h3.6l2.3 2.7"/><circle cx="7" cy="15.5" r="2.3"/><circle cx="17.6" cy="15.5" r="2.3"/></symbol><symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2"/><path d="M12 5v3"/><circle cx="12" cy="4" r="1"/><circle cx="9.5" cy="12.5" r="1.1"/><circle cx="14.5" cy="12.5" r="1.1"/><path d="M9.5 15.5h5M3 11.5v3.5M21 11.5v3.5"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.6 4.2a4.6 4.6 0 0 0-4.4 6L4 16.4 7.6 20l6.2-6.2a4.6 4.6 0 0 0 6-4.4l-2.8 2.8-2.6-.6-.6-2.6z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx=".5"/><rect x="13" y="4" width="7" height="7" rx=".5"/><rect x="4" y="13" width="7" height="7" rx=".5"/><rect x="13" y="13" width="7" height="7" rx=".5"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path d="M12 9v6M9 12h6"/></symbol><symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></symbol><symbol id="i-edges" viewBox="0 0 24 24"><path d="M4 8.5 8.5 4H20v11.5L15.5 20H4z"/><path d="M4 8.5h11.5V20M15.5 8.5 20 4"/></symbol><symbol id="i-explode" viewBox="0 0 24 24"><rect x="9.2" y="9.2" width="5.6" height="5.6"/><path d="M4 4l3.2 3.2M20 4l-3.2 3.2M4 20l3.2-3.2M20 20l-3.2-3.2"/><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3"/></symbol><symbol id="i-balloon" viewBox="0 0 24 24"><circle cx="14.5" cy="9.5" r="5.5"/><path d="M10.6 13.4 4 20"/><path d="M13.6 8.1 15 7v5"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol><symbol id="i-collapse" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol><symbol id="i-chev-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol><symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-assembly" viewBox="0 0 24 24"><path d="M12 3 20 7v4.5l-8 4-8-4V7z"/><path d="M4 7l8 4 8-4M12 11v4.5"/><path d="M4 15.5 12 19.5l8-4"/></symbol><symbol id="i-part" viewBox="0 0 24 24"><path d="M12 4 19.5 8v8L12 20l-7.5-4V8z"/><path d="M4.5 8 12 12l7.5-4M12 12v8"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></symbol><symbol id="i-section" viewBox="0 0 24 24"><path d="M5.5 3.5h13v17h-13z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4.5"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M8.5 3.5h7l1.8 2.7-1.8 2.8h-7L6.7 6.2z"/><path d="M10 9v11.5h4V9"/><path d="M10 12.5l4-1.2M10 16l4-1.2"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="1.5"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8.5 6l1.5-2h4l1.5 2"/></symbol><symbol id="i-props" viewBox="0 0 24 24"><path d="M5 3.5h14v17H5z"/><path d="M8 8h2M12.5 8H16M8 12h2M12.5 12H16M8 16h2M12.5 16H16"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol><symbol id="i-mill" viewBox="0 0 24 24"><path d="M9 3h6v4H9z"/><path d="M10 7v8l2 3 2-3V7"/><path d="M10 10.5l4-1.5M10 13.5l4-1.5"/><path d="M4 21h16"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol><symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-8 8"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="titlebar">
+  <a class="tb-home" href="../index.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg><span>Home</span></a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../index.html#about">David Dwyer</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li aria-current="page">Canopy</li>
+    </ol>
+  </nav>
+  <span class="tb-file" title="Document name">canopy-v3</span>
+  <button class="icon-btn" type="button" data-help aria-expanded="false" aria-controls="help-pop"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-help"></use></svg><span class="tb-help-label">How to use this site</span></button>
+</header>
+
+<aside class="taskpane" aria-label="Résumé and contact">
+  <ul>
+    <li><a class="is-resume" href="../assets/docs/David-Dwyer-Resume.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-resume"></use></svg><span class="tp-label">Résumé (PDF)</span></a></li>
+    <li><a href="https://www.linkedin.com/in/daviddwyer" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg><span class="tp-label">LinkedIn</span></a></li>
+    <li><a href="mailto:davidd22@tamu.edu"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg><span class="tp-label">Email davidd22@tamu.edu</span></a></li>
+  </ul>
+</aside>
+
+<div class="doc-layout">
+  <button class="sections-toggle" type="button" aria-expanded="false" aria-controls="doc-tree"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg><span>Sections</span><span class="current">Overview</span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chev-down"></use></svg></button>
+  <div class="tree" id="doc-tree">
+      <p class="tree-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg>Contents</p>
+      <nav aria-label="Sections of this page">
+        <ul>
+          <li><a class="tree-item tree-root" href="#overview" data-label="Overview"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-assembly"></use></svg><span>canopy-v3</span></a>
+            <ul><li><a class="tree-item" href="#overview" data-label="Overview"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Overview</span></a></li><li><a class="tree-item" href="#media" data-label="Renders"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-photo"></use></svg><span>Renders</span></a></li><li><a class="tree-item" href="#glance" data-label="At a glance"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg><span>At a glance</span></a></li><li><a class="tree-item" href="#brief" data-label="The brief and the idea"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>The brief and the idea</span></a></li><li><a class="tree-item" href="#optics" data-label="How the optics work"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg><span>How the optics work</span></a></li><li><a class="tree-item" href="#pools" data-label="Light where people sit"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Light where people sit</span></a></li><li><a class="tree-item" href="#anatomy" data-label="Anatomy"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-assembly"></use></svg><span>Anatomy</span></a></li><li><a class="tree-item" href="#sensing" data-label="Sensing without cameras"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Sensing without cameras</span></a></li><li><a class="tree-item" href="#structure" data-label="Earthquake-ready hang"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Earthquake-ready hang</span></a></li><li><a class="tree-item" href="#fusion" data-label="Designing it in Fusion"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg><span>Designing it in Fusion</span></a></li><li><a class="tree-item" href="#making" data-label="Making it"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mill"></use></svg><span>Making it</span></a></li><li><a class="tree-item" href="#lifecycle" data-label="Sustainability and cost"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Sustainability and cost</span></a></li><li><a class="tree-item" href="#bench" data-label="Bench test"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Bench test</span></a></li><li><a class="tree-item" href="#evolution" data-label="How it evolved"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>How it evolved</span></a></li><li><a class="tree-item" href="#downloads" data-label="Downloads"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg><span>Downloads</span></a></li></ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  <main id="main" class="doc-main">
+    <header class="doc-head" id="overview">
+      <div>
+        <h1>Canopy: a ceiling light that lights only the seats in use</h1>
+        <p class="doc-sub">Personal project · Instructables × Autodesk “Yours for the Making” student contest (LA28 theme)</p>
+        <p class="doc-lead">A single pendant light for shared public rooms. It hangs from one ceiling box, and its 61 mirror leaves fold the light from 69 small LEDs down onto the tables. Radar and thermal sensors, with no cameras, tell it which seats are taken, so it lights only those. I designed the whole fixture as one parametric model in Autodesk Fusion, from the optics and electronics to an earthquake-ready hang, a bill of materials and costs at volume.</p>
+      </div>
+      <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Designer</dd></div><div><dt>Tools</dt><dd>Autodesk Fusion</dd></div><div><dt>Timeline</dt><dd>October–December 2026</dd></div><div><dt>Model</dt><dd>2,406 features, 784 parameters, 454 joints</dd></div><div><dt>Status</dt><dd>Design complete; bench test planned</dd></div></dl></aside>
+    </header>
+    <div class="viewport viewport--media is-ready" id="media">
+      <div class="vp-stage">
+        <div class="vp-hud" role="group" aria-label="Choose what to show"><div class="vp-seg"><button type="button" data-media="pane-room" aria-pressed="true">In the room</button><button type="button" data-media="pane-seated" aria-pressed="false">From a table</button><button type="button" data-media="pane-fixture" aria-pressed="false">The fixture</button><button type="button" data-media="pane-under" aria-pressed="false">From below</button></div></div>
+        <div class="media-pane" id="pane-room"><img src="../assets/img/canopy-01-cover-room-dusk.webp" alt="A public room at dusk: Canopy hangs from the ceiling and leaf-shaped pools of warm light sit on the tables where people are seated, while the empty tables stay dark." width="1266" height="950"></div><div class="media-pane" id="pane-seated" hidden><img src="../assets/img/canopy-03-seated-view.webp" alt="The view from an empty table: Canopy overhead, its crown glowing, with pools of light on the tables where people are sitting." width="1600" height="1200"></div><div class="media-pane" id="pane-fixture" hidden><img src="../assets/img/canopy-04-fixture.webp" alt="Canopy on its own against a dark background, showing the crown, the mirror leaves, the stem and the rosette." width="1280" height="960"></div><div class="media-pane" id="pane-under" hidden><img src="../assets/img/canopy-06-underside.webp" alt="Canopy from below: the rosette with its sensor pods and medallion under the mirror leaves." width="1200" height="900"></div>
+      </div>
+    </div>
+    <p class="vp-caption">Fusion renders. In the room views, the pools of light are drawn where the light simulation predicts them.</p>
+
+      <section class="feature" id="glance" aria-labelledby="glance-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg><h2 id="glance-h">At a glance</h2></div>
+        <div class="readouts">
+          <div class="readout"><b>62% less</b><span>energy than lighting the same area evenly: about 338 vs 898 kWh a year</span></div>
+          <div class="readout"><b>61 + 69</b><span>mirror leaves and LEDs; choosing which LED to light chooses where the light lands</span></div>
+          <div class="readout"><b>32 seats</b><span>at 8 tables, in a 7.3 m (24 ft) circle, from one fixture</span></div>
+          <div class="readout"><b>13 W</b><span>of LED power to light 7 people at 5 tables to 250 lux</span></div>
+        </div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <tbody>
+              <tr><td>Size</td><td>About 1.75 m (5 ft 9 in) across; hangs 0.89 m below a 3.05 m (10 ft) ceiling, with its lowest point 2.16 m (85 in) above the floor</td></tr>
+              <tr><td>Weight</td><td>21.1 kg hanging (heaviest version); 26.0 kg including the ceiling box and power supply</td></tr>
+              <tr><td>Light</td><td>69 LEDs (61 table pools + 8 wall accents) off 61 mirror leaves, plus a 10-LED uplight for the leaf crown and ceiling. Median pool 313 lux at full drive, designed to hold 250 lux on a taken seat</td></tr>
+              <tr><td>Sensing</td><td>24 GHz radar and 32 × 24 thermal arrays, plus time-of-flight depth sensors in the full kit. No cameras</td></tr>
+              <tr><td>Power</td><td>48 V Class 2 from one Mean Well PLN-100-48 in the ceiling box; firmware cap of 88 W</td></tr>
+              <tr><td>Versions</td><td>Tier 1: canopy and LEDs · Tier 2: + sensing · Tier 3: + three aiming turrets</td></tr>
+              <tr><td>Cost (Tier 2, estimate)</td><td>About $1,860–3,110 per fixture at ~100 a year; $1,250–2,030 at ~1,000 a year</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="feature" id="brief" aria-labelledby="brief-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="brief-h">The brief and the idea</h2></div>
+        <div class="prose">
+          <p>The contest asked for furniture, fixtures and equipment for <strong>shared, public, high-use spaces</strong> in a city like Los Angeles: real products that could be <strong>manufactured at scale</strong>, with thought given to materials, cost, sustainability and the full product lifecycle. The brief’s own shorthand was “fixture, not facility”.</p>
+          <p>I chose lighting because every shared room has it, and it’s usually done badly. A typical lounge or reading room is lit evenly from wall to wall, all day, whether one person is in it or forty. The light falls on empty chairs, the downlights sit in people’s line of sight, and when the furniture moves, the lighting doesn’t. Canopy turns that around:</p>
+          <ul>
+            <li><strong>One fixture, one ceiling box.</strong> No grid of downlights to install, aim or rewire when the room changes.</li>
+            <li><strong>Light places, not people.</strong> The light belongs to tables. When someone sits down, the pool on their seat fades up in about a second. When they leave, it holds at 30% for a minute, then fades out. Someone walking through never gets a following spotlight.</li>
+            <li><strong>Mirrors do the aiming.</strong> The LEDs in the hub point <em>up</em> at the mirror leaves above. Each leaf is tilted to throw a leaf-shaped pool of light onto one spot at table height.</li>
+            <li><strong>Built to move.</strong> LA28 is building its Games footprint from existing and temporary venues, so Canopy comes down and re-commissions itself in a new room: a Games-time lounge first, then a library or a city cooling centre afterwards.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="feature" id="optics" aria-labelledby="optics-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg><h2 id="optics-h">How the optics work</h2></div>
+        <div class="prose">
+          <p>A flat mirror can’t concentrate light; it can only move where the light appears to come from. So each leaf gets its own LED and its own narrow beam, and the canopy works as a fixed <strong>lookup table</strong>: every leaf is permanently aimed at one spot, and the fixture “aims” by choosing which LED to switch on.</p>
+          <ul>
+            <li><strong>Geometry.</strong> The LEDs sit 0.55 m below the leaves, and the tables are 2.05 m below them. Each leaf’s tilt is the half-vector between the direction to its LED and the direction to its target.</li>
+            <li><strong>A virtual sun.</strong> Seen from the table, each LED appears to shine from its mirror image about 3.3 m up, above the ceiling. The leaf acts like a window that this virtual sun shines through, which is why every pool takes the shape of its leaf, scaled by about 4.7×. A 176 × 98 mm leaf throws a pool about 0.8 m long, the size of a table.</li>
+            <li><strong>Targets.</strong> The targets started on a golden-angle (sunflower) spiral so the pools cover the floor whatever the furniture layout. A tilt search then refined them, weighing coverage against pool size and steep tilts and keeping every beam clear of the hub. The mean tilt is 7.8°; the steepest leaf is about 23°.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w6"><button type="button" class="shot "><img src="../assets/img/canopy-08-light-paths-hub.webp" alt="Every LED’s light path from the hub up to its leaf and down to its target at table height." loading="lazy"></button><figcaption>All 69 light paths: hub → leaf → table</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/canopy-09-light-paths-side.webp" alt="Side view of the 69 light paths from the LEDs in the hub up to the mirror leaves and down to table height." loading="lazy"></button><figcaption>The same paths from the side</figcaption></figure></div>
+        <div class="prose">
+          <h3>Why mirrors, not 61 downlights</h3>
+          <p>Folding the light off the canopy makes it arrive more steeply than aiming the same LEDs straight at the tables. Steeper light means rounder pools, fewer shadows and, above all, less glare, because the bright source sits high above eye level instead of in the line of sight across the room.</p>
+        </div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <thead><tr><th scope="col"></th><th scope="col">Folded (Canopy)</th><th scope="col">Same LEDs aimed straight down</th></tr></thead>
+            <tbody>
+              <tr><td>Angle from vertical at the pool, median / farthest</td><td>46° / 55°</td><td>59° / 67°</td></tr>
+              <tr><td>Pool stretch from the slant, farthest pool</td><td>1.74×</td><td>2.52×</td></tr>
+              <tr><td>Where the light appears to come from</td><td>3.26 m up, above the ceiling</td><td>the hub, 2.25 m up</td></tr>
+              <tr><td>Bright sources within 30° of a seated person’s eye line</td><td>1 of 61</td><td>46 of 61</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="gallery"><figure class="w12"><button type="button" class="shot plate wide"><img src="../assets/img/canopy-fig2-fold-vs-direct.webp" alt="Chart comparing, for every pool, the angle the light arrives at and how high the bright source sits above a seated eye, for the mirror design and for direct downlighting." loading="lazy"></button><figcaption>Arrival angle and source height for every pool: mirrors vs direct</figcaption></figure><figure class="w12"><button type="button" class="shot plate wide"><img src="../assets/img/canopy-fig3-fold-section.webp" alt="Section through the farthest pool: the light path from the LED to the leaf to the table, the LED’s virtual image above the ceiling, and the direct path for comparison." loading="lazy"></button><figcaption>Section through the farthest pool, 3.6 m out, with the LED’s virtual image above the ceiling</figcaption></figure></div>
+        <div class="prose">
+          <h3>The beam-width problem, and why the hub grew</h3>
+          <p>From its LED, each leaf fills only a small cone, about 4° in half-angle on average, so the beam width sets the efficiency. With a 10 mm optic (12° beam) only about 31% of the light reached its leaf, and the median pool managed about 150 lux. A 20 mm optic (Carclo 10003, 7.3°) puts about 60% on the leaf. The larger optics didn’t fit, so I scaled the LED map up 1.5× and grew the hub from Ø220 to about Ø330 mm. The leaves re-aimed by under 1° on average, and the pools barely moved.</p>
+        </div>
+      </section>
+      <section class="feature" id="pools" aria-labelledby="pools-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="pools-h">Light where people sit</h2></div>
+        <div class="prose">
+          <p>I simulated every pool from the model’s final geometry: a Gaussian 7.3° beam, 88% optic transmission and 95% mirror reflectance, counting light only where it passes through the leaf’s outline.</p>
+          <ul>
+            <li><strong>Every pool reaches at least 211 lux at full drive.</strong> The median is 313 lux, and 44 of 61 reach the 250 lux design point.</li>
+            <li><strong>A busy hour:</strong> seven people at five tables, one of them a wheelchair user, are served by six pools at 250 lux on 13 W of LED power. Lighting the same 24 ft circle evenly to 300 lux takes about 206 W.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w12"><button type="button" class="shot plate wide"><img src="../assets/img/canopy-fig1-pools-plan.webp" alt="Room plan at table height. Left: all 61 leaf-shaped pools, showing coverage. Right: a busy-hour example where only the taken seats are lit." loading="lazy"></button><figcaption>Left: all 61 pools. Right: a busy hour, with only the taken seats lit</figcaption></figure></div>
+      </section>
+      <section class="feature" id="anatomy" aria-labelledby="anatomy-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-assembly"></use></svg><h2 id="anatomy-h">Anatomy of the fixture</h2></div>
+        <div class="prose">
+          <p>From the ceiling down:</p>
+          <ol>
+            <li><strong>Ceiling box:</strong> a steel box on the junction box holds the power supply and mains connections. Only 48 V Class 2 power leaves it.</li>
+            <li><strong>Hang:</strong> three Ø2 mm stainless wire ropes carry the whole fixture, adjusted with Gripple HangFast clamps, plus a slack safety cable.</li>
+            <li><strong>Crown:</strong> 55 translucent polycarbonate leaves that catch spill and uplight and glow, so the fixture reads as foliage, not hardware.</li>
+            <li><strong>Spider plate:</strong> 5 mm 5052 aluminium, cut as 13 nested arms, a hub ring and rim arcs joined by 32 bolted splices, so it fits standard sheet and flat-packs.</li>
+            <li><strong>Mirror leaves:</strong> 0.5 mm MIRO 5 aluminium mirror (95% reflectance) hemmed over a 1.5 mm spine. Each sits on its own printed wedge seat with a dowel, so it goes back at exactly the same angle every time. No glue, and no hole in the mirror face.</li>
+            <li><strong>Hub:</strong> an 8 mm aluminium disc carries the 69 LEDs, each on a saw-cut aluminium “puck” angled at its leaf. The puck doubles as the LED’s heat path.</li>
+            <li><strong>Driver tray and rosette:</strong> a spun tray holds the driver and controller; a dished shell of 39 overlapping leaves hides it from below, inside the beam-free core.</li>
+            <li><strong>Sensor pods and turrets:</strong> three pods hold the radar and thermal sensors; Tier 3 adds three pan/tilt spotlights that can aim at any leaf.</li>
+          </ol>
+        </div>
+        <div class="gallery"><figure class="w6"><button type="button" class="shot "><img src="../assets/img/canopy-07-light-engine.webp" alt="Close-up of the light engine: the 69 LEDs and their narrow optics in the hub, seen between the mirror leaves." loading="lazy"></button><figcaption>The light engine: 69 LEDs on angled pucks in the hub</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/canopy-05-fixture-full.webp" alt="Canopy on its own against a dark background, with the stem and ceiling hang visible." loading="lazy"></button><figcaption>The full fixture, from the crown to the rosette</figcaption></figure></div>
+      </section>
+      <section class="feature" id="sensing" aria-labelledby="sensing-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="sensing-h">Sensing without cameras</h2></div>
+        <div class="prose">
+          <p>Canopy needs to know which tables are in use, including when someone sits reading without moving, whether someone is standing in a beam, and how much daylight is already on each table. It does all of that without a single image.</p>
+          <ul>
+            <li><strong>Radar</strong> (three 24 GHz modules) tracks people moving; <strong>thermal arrays</strong> (three 32 × 24) see people who sit still, radar’s weak spot; a <strong>time-of-flight depth sensor</strong> looks straight down, where the radar is blind; a <strong>light sensor</strong> handles daylight dimming.</li>
+            <li><strong>Occupancy is sticky:</strong> a table turns on when someone stops at it for 3 seconds or a seated shape appears, and stays on while either sensor sees them.</li>
+            <li><strong>Glare guard:</strong> if a standing person walks into an active beam, that pool dims to 30% in half a second.</li>
+            <li><strong>Privacy:</strong> everything is processed on the fixture, and only “occupied / vacant” and hourly counts are kept. There is no cloud.</li>
+            <li><strong>Commissioning:</strong> hang it, level it, and it scans the empty room, finds the tabletops and assigns each table its nearest pools. A nightly self-check flags any dead LED.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="feature" id="structure" aria-labelledby="structure-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="structure-h">An earthquake-ready hang</h2></div>
+        <div class="prose">
+          <p>Los Angeles is earthquake country, so the hang follows California’s guidance for pendant fixtures (DSA IR 16-9, which applies ASCE 7) and LA’s luminaire-support bulletin.</p>
+          <ul>
+            <li><strong>Free to swing.</strong> The three cables carry everything, so Canopy swings as a level parallel pendulum. At 45° it moves 120 mm sideways and rises 50 mm, and the crown still clears the ceiling by 35 mm.</li>
+            <li><strong>Sized for the code case</strong> of 1.4 × the weight down and sideways at once: 410 N on the fixture, 137 N per cable. The ropes have a 16× margin and the clamps work at 31% of their rating. The safety cable alone could catch all 410 N with a 5.5× margin.</li>
+            <li><strong>LA’s 4× pull test:</strong> 828 N for the whole fixture, passed with an 8× margin.</li>
+            <li><strong>Headroom:</strong> the lowest point is 85 in, 5 in above the 80 in the ADA requires over walkways.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w4"><button type="button" class="shot "><img src="../assets/img/canopy-10-hang-top.webp" alt="The hang: ceiling box, three suspension cables to the crown, and the stem cap with its cord grip and safety cable." loading="lazy"></button><figcaption>The hang: ceiling box, three cables, safety cable</figcaption></figure><figure class="w4"><button type="button" class="shot "><img src="../assets/img/canopy-11-checks-plan.webp" alt="Plan view of the checks built into the model: the 80 in headroom plane, the 45° swing ring and the view footprint of each sensor." loading="lazy"></button><figcaption>Checks in plan: headroom, swing ring, sensor views</figcaption></figure><figure class="w4"><button type="button" class="shot "><img src="../assets/img/canopy-12-checks-side.webp" alt="Side view of the swing envelope, headroom plane and sensor footprints." loading="lazy"></button><figcaption>The same checks from the side</figcaption></figure></div>
+      </section>
+      <section class="feature" id="fusion" aria-labelledby="fusion-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg><h2 id="fusion-h">Designing it in Fusion</h2></div>
+        <div class="prose">
+          <p>The whole fixture is one parametric Fusion design, driven by the design data through user parameters and the Fusion API.</p>
+          <ul>
+            <li><strong>Live aim.</strong> Every leaf is aimed by construction. Change where a leaf should throw its light and the leaf re-tilts, its LED re-aims, and its seat, puck and the plate and disc holes all follow. All 69 land within 0.007° of their design aim.</li>
+            <li><strong>Scale:</strong> 2,406 timeline features, 784 user parameters and 454 joints, all healthy.</li>
+            <li><strong>Configurations:</strong> Tier 1, Tier 2, Tier 3 and Full kit are configurations of one file, each with its own parts list.</li>
+            <li><strong>Checked:</strong> interference checks across every subsystem, including the full wiring harness, show no clashes. A hidden “Checks” component holds the headroom plane, swing envelope and sensor views.</li>
+            <li><strong>Ready for manufacturing:</strong> 145 components carry part numbers and descriptions, so the bill of materials and drawing parts lists fill themselves. Every part has a physical material, which gives the 21.1 kg used in the load checks.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="feature" id="making" aria-labelledby="making-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mill"></use></svg><h2 id="making-h">Making it</h2></div>
+        <div class="prose"><p>Designed for ordinary processes and as few unique tools as possible. Everything comes apart with hand tools, and any single LED or mirror leaf comes out with one screw.</p></div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <thead><tr><th scope="col">Part</th><th scope="col">Process</th></tr></thead>
+            <tbody>
+              <tr><td>Spider plate</td><td>Laser or waterjet cut from standard 5 mm sheet as nested pieces (about 0.62 m² of sheet instead of a 1.67 m square), bolted with keyed, engraved splices</td></tr>
+              <tr><td>Mirror leaves</td><td>Laser-cut MIRO 5 with its protective film on, nested head to tail, hemmed over a laser-cut spine; a blanking die at volume</td></tr>
+              <tr><td>Leaf seats (69 unique angles)</td><td>3D printed in one batch (MJF PA12, or recycled PETG), with engraved IDs; ±0.5°</td></tr>
+              <tr><td>LED pucks</td><td>Saw-cut from Ø20 aluminium bar at each LED’s angle in a fixtured saw; ±1° costs under 3% of the light</td></tr>
+              <tr><td>Hub disc</td><td>One 3-axis setup: faced, drilled and tapped</td></tr>
+              <tr><td>Tray, rosette shell, medallion</td><td>Spun aluminium</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="feature" id="lifecycle" aria-labelledby="lifecycle-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="lifecycle-h">Sustainability and cost</h2></div>
+        <div class="prose">
+          <ul>
+            <li><strong>Materials:</strong> 26.0 kg in all, 89% metal, all recyclable in existing scrap streams.</li>
+            <li><strong>Carbon payback:</strong> the energy saved repays Canopy’s whole material footprint in about 2.8 years, or 1.1 years with ≥ 75% recycled aluminium.</li>
+            <li><strong>Over ten years</strong>, Canopy with recycled aluminium comes to about 790 kg CO₂e for materials and electricity, against about 1,785 kg for uniform downlights’ electricity alone.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w12"><button type="button" class="shot plate wide"><img src="../assets/img/canopy-fig4-ten-year-carbon.webp" alt="Ten-year carbon for one 24 ft table area: fixture materials plus electricity for Canopy, against the electricity alone for uniform downlights." loading="lazy"></button><figcaption>Ten-year carbon for one 24 ft table area. Electronics, packaging and transport aren’t included, so the material figures are a floor.</figcaption></figure></div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <thead><tr><th scope="col">Estimated cost per fixture</th><th scope="col">1 prototype (parts only)</th><th scope="col">~100 a year</th><th scope="col">~1,000 a year</th></tr></thead>
+            <tbody>
+              <tr><td>Tier 1: canopy + LEDs</td><td>$3,510–6,640</td><td>$1,620–2,770</td><td>$1,060–1,780</td></tr>
+              <tr><td>Tier 2: + sensing</td><td>$3,920–7,230</td><td>$1,860–3,110</td><td>$1,250–2,030</td></tr>
+              <tr><td>Tier 3: + 3 turrets</td><td>$4,320–7,930</td><td>$2,080–3,450</td><td>$1,400–2,270</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted small">The ~100 and ~1,000 columns include assembly labour and amortised tooling.</p>
+      </section>
+      <section class="feature" id="bench" aria-labelledby="bench-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="bench-h">Proving it: the one-pool bench test</h2></div>
+        <div class="prose">
+          <p>The core claim is that a leaf on a printed seat puts a predictable pool of light in a predictable place. That can be tested on a bench for about $30: a board stands in for the plate, a printed seat and a mirror cut to the leaf outline go on it, the LED sits 580 mm in front, and a wall 2.08 m away stands in for the table. The test is planned, with these predictions:</p>
+        </div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <thead><tr><th scope="col">Leaf</th><th scope="col">Pool centre along the wall</th><th scope="col">Pool size</th><th scope="col">Lux at the centre at 0.30 / 0.93 / 1.20 A</th></tr></thead>
+            <tbody>
+              <tr><td>L55 (typical)</td><td>2,234 mm</td><td>861 × 502 mm</td><td>153 / 420 / 509</td></tr>
+              <tr><td>L58 (farthest pool)</td><td>2,923 mm</td><td>977 × 622 mm</td><td>99 / 272 / 331</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="prose"><p><strong>Pass lines:</strong> pool centre within 36 mm (±0.5° of leaf tilt), size within 10%, brightness within 25%. The test sheets and the seat, puck and leaf files are in the downloads below, so anyone can repeat it.</p></div>
+      </section>
+      <section class="feature" id="evolution" aria-labelledby="evolution-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="evolution-h">How the design evolved</h2></div>
+        <div class="prose">
+          <ul>
+            <li><strong>Mid-October:</strong> the first idea, sideways “periscope” leaves, put spill at eye level. It became a fixed-leaf canopy lit from below that works as a lookup table.</li>
+            <li><strong>Rejected:</strong> one floodlight with switchable privacy-film leaves. Frosted isn’t off, and it would have used 6–15× the power.</li>
+            <li><strong>Rejected:</strong> a moving-spotlight-only version that lights one table at a time. Its best idea survived as the Tier 3 turret.</li>
+            <li><strong>Late October:</strong> the three-tier form: a glowing crown, tilted mirror leaves and a solid rosette that hides the engine.</li>
+            <li><strong>November:</strong> the beam-width analysis grew the hub; the compound-angle hub became a flat disc with saw-cut pucks; the plate became nested pieces.</li>
+            <li><strong>Late November:</strong> the complete parametric model, with electronics, wiring, turrets and tier configurations.</li>
+            <li><strong>December:</strong> the earthquake-ready hang and load checks, the light simulation, codes, lifecycle and cost at volume, and the renders.</li>
+          </ul>
+          <p><strong>Next:</strong> run the bench test and publish predicted vs measured; static-stress and thermal studies in Fusion; flat patterns, sheet nesting and CAM for manufacturing.</p>
+        </div>
+      </section>
+      <section class="feature" id="downloads" aria-labelledby="downloads-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg><h2 id="downloads-h">Downloads</h2></div>
+        <div class="table-scroll wide">
+          <table class="iter">
+            <thead><tr><th scope="col">File</th><th scope="col">What it is</th></tr></thead>
+            <tbody><tr><td><a href="../assets/downloads/canopy/model/CanopyV3_live_v11.f3d" download>CanopyV3_live_v11.f3d</a></td><td>The complete Fusion model (14.7 MB)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/canopy_bench_test_sheets.pdf" download>canopy_bench_test_sheets.pdf</a></td><td>Printable test sheets for leaves L55 and L58</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/seat_L55.stl" download>seat_L55.stl</a></td><td>Printable leaf seat for the bench test (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/seat_L58.stl" download>seat_L58.stl</a></td><td>Printable leaf seat for the bench test (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/puck_L55.stl" download>puck_L55.stl</a></td><td>Printable LED puck for the bench test (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/puck_L58.stl" download>puck_L58.stl</a></td><td>Printable LED puck for the bench test (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/leaf_outline.dxf" download>leaf_outline.dxf</a></td><td>Cut file for the mirror leaf (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/bench-test/spine_outline.dxf" download>spine_outline.dxf</a></td><td>Cut file for the leaf spine (mm)</td></tr><tr><td><a href="../assets/downloads/canopy/data/canopy_v3_parts_by_tier.csv" download>canopy_v3_parts_by_tier.csv</a></td><td>Parts list by tier</td></tr><tr><td><a href="../assets/downloads/canopy/data/pools.csv" download>pools.csv</a></td><td>Per-pool simulation results</td></tr><tr><td><a href="../assets/downloads/canopy/data/canopy_cost_at_volume.csv" download>canopy_cost_at_volume.csv</a></td><td>Cost lines at 1, ~100 and ~1,000 a year</td></tr><tr><td><a href="../assets/downloads/canopy/data/lifecycle_materials.csv" download>lifecycle_materials.csv</a></td><td>Mass and carbon by material</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    <a class="next-doc" href="go-kart.html">
+      <img src="../assets/img/kart-1.webp" alt="" loading="lazy">
+      <span><small>Next project</small><b>Custom go-kart</b></span>
+      <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+    </a>
+    <footer class="doc-foot">
+      <span>© <span id="year">2026</span> David Dwyer</span>
+      <a href="mailto:davidd22@tamu.edu">davidd22@tamu.edu</a>
+      <a href="https://www.linkedin.com/in/daviddwyer" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="../assets/docs/David-Dwyer-Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+    </footer>
+  </main>
+</div>
+
+<nav class="doctabs" aria-label="Pages">
+  <ul>
+    <li><a href="../index.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg>Welcome</a></li><li><a href="../projects/chassis.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Chassis</a></li><li><a href="../projects/torsion-jig.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Torsion jig</a></li><li><a href="../projects/competition-cart.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Comp. cart</a></li><li><a href="../projects/fsae-brake-pedal.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Brake pedal</a></li><li><a href="../projects/canopy.html" aria-current="page"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Canopy</a></li><li><a href="../projects/go-kart.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg>Go-kart</a></li><li><a href="../projects/scorpius.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>Scorpius</a></li><li><a href="../projects/hawkbot.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-robot"></use></svg>HawkBot</a></li><li><a href="../projects/eagle-scout.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg>Eagle Scout</a></li>
+  </ul>
+  <div class="status"><span><span class="dot" aria-hidden="true"></span>Looking for engineering internships</span><span>Mechanical Engineering, Texas A&amp;M</span></div>
+</nav>
+<nav class="mobilebar" aria-label="Quick links">
+  <ul>
+    <li><a href="../index.html"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg><span>Home</span></a></li>
+    <li><a class="is-resume" href="../assets/docs/David-Dwyer-Resume.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-resume"></use></svg><span>Résumé</span></a></li>
+    <li><a href="https://www.linkedin.com/in/daviddwyer" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg><span>LinkedIn</span></a></li>
+    <li><a href="mailto:davidd22@tamu.edu"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg><span>Email</span></a></li>
+  </ul>
+</nav>
+<div class="help-pop" id="help-pop" role="dialog" aria-labelledby="help-title" hidden>
+  <h2 id="help-title">How to use this site</h2>
+  <ol>
+    <li>On the Home page, click a project to open it.</li>
+    <li>Drag a 3D model to rotate it. To zoom, click inside it first (or hold Ctrl) and scroll, or pinch on a phone.</li>
+    <li>The blue Home button at the top left always brings you back. The tabs along the bottom switch between projects.</li>
+    <li>My résumé, LinkedIn and email are on the right edge of the screen, or along the bottom on a phone.</li>
+  </ol>
+  <button class="btn" type="button" data-help-close>Got it</button>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

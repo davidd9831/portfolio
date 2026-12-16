@@ -151,7 +151,7 @@
       var q = norm(input ? input.value.trim() : '');
       var shown = 0;
       cards.forEach(function (li) {
-        var ok = (filter === 'all' || li.dataset.team === filter) && (!q || norm(li.textContent + ' ' + (li.dataset.keywords || '')).indexOf(q) !== -1);
+        var ok = (filter === 'all' || li.dataset.team === filter || (filter === 'ongoing' && li.dataset.status === 'ongoing')) && (!q || norm(li.textContent + ' ' + (li.dataset.keywords || '')).indexOf(q) !== -1);
         li.hidden = !ok;
         if (ok) shown++;
       });
@@ -396,6 +396,38 @@
     });
   }
 
+  /* ---------------------------------------------------------------
+     Data charts: a tooltip for each point (hover, or Tab to it)
+     --------------------------------------------------------------- */
+  function initCharts() {
+    $$('.chart-fig').forEach(function (fig) {
+      var tip = doc.createElement('div');
+      tip.className = 'chart-tip';
+      tip.hidden = true;
+      tip.setAttribute('role', 'status');
+      fig.appendChild(tip);
+      function show(pt) {
+        var mk = $('.mk.s-real', pt) || pt;
+        var fr = fig.getBoundingClientRect(), r = mk.getBoundingClientRect();
+        tip.textContent = pt.getAttribute('data-tip');
+        tip.hidden = false;
+        var x = r.left - fr.left + r.width / 2, y = r.top - fr.top;
+        var w = tip.offsetWidth, h = tip.offsetHeight;
+        x = Math.max(6, Math.min(fr.width - w - 6, x - w / 2));
+        y = y - h - 12; if (y < 4) y = r.bottom - fr.top + 12;
+        tip.style.left = x + 'px'; tip.style.top = y + 'px';
+      }
+      function hide() { tip.hidden = true; }
+      $$('.pt', fig).forEach(function (pt) {
+        pt.addEventListener('mouseenter', function () { show(pt); });
+        pt.addEventListener('focus', function () { show(pt); });
+        pt.addEventListener('click', function () { show(pt); });
+        pt.addEventListener('mouseleave', hide);
+        pt.addEventListener('blur', hide);
+      });
+    });
+  }
+
   function init() {
     runSplash();
     initTabs();
@@ -404,6 +436,7 @@
     initTree();
     initMedia();
     initLightbox();
+    initCharts();
     fileProtocolNote();
     var y = doc.getElementById('year');
     if (y) y.textContent = String(new Date().getFullYear());
