@@ -121,4 +121,4 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 - If new test data comes in, send it to Claude to redraw the charts; the data table under them shows every number.
 
 ### Placeholders
-- `assets/img/placeholder-chassis.svg` and `placeholder-cart.svg` stand in for photos on the chassis and competition cart pages and cards until real photos are added.
+- `assets/img/placeholder-cart.svg` stands in for photos on the competition cart page and card until real images are added.
