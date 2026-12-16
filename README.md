@@ -121,10 +121,15 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 - If new test data comes in, send it to Claude to redraw the charts; the data table under them shows every number.
 
 ### Placeholders
-- `assets/img/placeholder-cart.svg` stands in for photos on the competition cart page and card until real images are added.
 
 ### Canopy 3D model
 
 - `assets/models/canopy.glb` (about 300 KB) is a simplified copy of the `canopy.glb` you exported from Fusion. Fasteners, splices, the seat and puck hardware and the antenna were removed, every mesh was decimated to roughly 15% of its triangles, and the file is Draco-compressed. It's for looking, not building: the full model is the `.f3d` in `assets/downloads/canopy/`.
 - The parts and labels are in `js/models/canopy.js`. They match the top-level component names from Fusion by how they start (for example `Crown leaves`), so renaming a component in Fusion and re-exporting means updating `prefixes` there.
 - The poster shown before the model loads is `assets/img/canopy-3d.webp`, a screenshot of the viewer.
+
+### Competition cart 3D model
+
+- `assets/models/competition-cart.glb` (about 600 KB) was converted from `Assmebly 2 of ev cart 2 3.STEP` (SolidWorks, Dec 16, 2026) with OpenCascade, then the screws and bolts were removed, the meshes decimated and the file Draco-compressed. The spring was exported in its `Squeezed` configuration, so the model shows the brake released.
+- Parts and labels are in `js/models/competition-cart.js`, matched by the SolidWorks part names (for example `Push Brake Bar`, `configurable spring`). Renaming a part in SolidWorks means updating `prefixes` there.
+- The brake drawings on the page (`cart-dwg-*.webp`) are crops of three views from `Cart brake drawing set.pdf`. The design numbers table comes from the same set; they are calculated, not measured, until the cart is built.

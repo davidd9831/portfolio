@@ -7,7 +7,7 @@
   <meta name="description" content="A competition cart for Texas A&amp;M Formula SAE EV, rated for about 500–600 lb. I designed its drivetrain: wheel selection, mounting and braking.">
   <meta property="og:title" content="Competition Cart — Texas A&amp;M FSAE EV | David Dwyer">
   <meta property="og:description" content="A competition cart for Texas A&amp;M Formula SAE EV, rated for about 500–600 lb. I designed its drivetrain: wheel selection, mounting and braking.">
-  <meta property="og:image" content="../assets/img/placeholder-cart.svg">
+  <meta property="og:image" content="../assets/img/cart-rear.webp">
   <meta name="theme-color" content="#e8ebee">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231c2126'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='%23ffffff'>DD</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@
       <nav aria-label="Sections of this page">
         <ul>
           <li><a class="tree-item tree-root" href="#overview" data-label="Overview"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-assembly"></use></svg><span>fsae-cart</span></a>
-            <ul><li><a class="tree-item" href="#overview" data-label="Overview"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Overview</span></a></li><li><a class="tree-item" href="#drivetrain" data-label="My part: the drivetrain"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg><span>My part: the drivetrain</span></a></li><li><a class="tree-item" href="#status" data-label="Status"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Status</span></a></li></ul>
+            <ul><li><a class="tree-item" href="#overview" data-label="Overview"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Overview</span></a></li><li><a class="tree-item" href="#drivetrain" data-label="My part: the drivetrain"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg><span>My part: the drivetrain</span></a></li><li><a class="tree-item" href="#brake" data-label="The dead-man brake"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>The dead-man brake</span></a></li><li><a class="tree-item" href="#drawings" data-label="Brake drawings"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Brake drawings</span></a></li><li><a class="tree-item" href="#cad" data-label="SolidWorks configurations"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>SolidWorks configurations</span></a></li><li><a class="tree-item" href="#status" data-label="Status"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span>Status</span></a></li></ul>
           </li>
         </ul>
       </nav>
@@ -59,18 +59,72 @@
       <div>
         <h1>Competition cart</h1>
         <p class="doc-sub">Texas A&amp;M Formula SAE EV · group project <span class="status-chip"><span class="dot" aria-hidden="true"></span>Work in progress</span></p>
-        <p class="doc-lead">A cart for the team to use at competition, designed as a group project and rated for about 500–600 lb. I was in charge of the drivetrain: choosing the wheels, working out how to mount them, and selecting a suitable braking system. The design is frozen, and we’re now making the drawings, bill of materials and cost estimates so it can be manufactured in the spring 2027 semester.</p>
+        <p class="doc-lead">A cart for the team to use at competition, designed as a group project and rated for about 500–600 lb. I was in charge of the drivetrain: choosing the wheels, mounting them, and designing the brake, a spring-loaded “dead-man” brake that holds the cart still unless someone is pushing it. The design is frozen, and we’re making the drawings, bill of materials and cost estimates so it can be built in the spring 2027 semester.</p>
       </div>
-      <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Drivetrain: wheels, mounting &amp; brakes</dd></div><div><dt>Tools</dt><dd>SolidWorks</dd></div><div><dt>Load rating</dt><dd>About 500–600 lb</dd></div><div><dt>Status</dt><dd>Design freeze; drawings and BOM for spring 2027 build</dd></div></dl></aside>
+      <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Drivetrain: wheels, mounting &amp; brakes</dd></div><div><dt>Tools</dt><dd>SolidWorks (configurations, global variables)</dd></div><div><dt>Load rating</dt><dd>About 500–600 lb</dd></div><div><dt>Status</dt><dd>Design frozen; drawings and BOM under way; build in spring 2027</dd></div></dl></aside>
     </header>
-      <p class="wip-note" role="note"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span><strong>This page is a work in progress.</strong> The cart is still on paper, so there’s nothing to show yet. SolidWorks screenshots, drawings and the full write-up will go here as the documentation is finished, and photos once it’s built in spring 2027.</span></p>
+      <p class="wip-note" role="note"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span><strong>Work in progress.</strong> The cart is designed but not built yet. Everything below is from the SolidWorks model and the brake drawings; photos and test results will follow once it’s built in spring 2027.</span></p>
+    <div class="viewport" id="model" data-viewer="competition-cart">
+      <div class="vp-stage"><img class="vp-poster" src="../assets/img/cart-3d.webp" alt="Render of the competition cart model. The interactive 3D model loads here."></div>
+    </div>
+    <p class="vp-caption">A simplified version of the SolidWorks assembly: screws and small hardware are left out and the shapes are coarser. The spring is shown in its squeezed (brake off) configuration. Drag to rotate. Click a part, or turn on Labels, to see what it does.</p>
+
       <section class="feature" id="drivetrain" aria-labelledby="drivetrain-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg><h2 id="drivetrain-h">My part: the drivetrain</h2></div>
         <div class="prose">
           <ul>
-            <li><strong>Wheel selection:</strong> wheels rated for the cart’s full 500–600 lb load, with margin.</li>
-            <li><strong>Mounting:</strong> how the wheels attach to the cart’s frame and carry that load into it.</li>
-            <li><strong>Braking:</strong> selecting a braking system suited to the loaded cart.</li>
+            <li><strong>Wheels:</strong> four 10 in pneumatic casters from McMaster-Carr with 4.10/3.50-4 tires. The pair at the front have their own foot brakes.</li>
+            <li><strong>Mounting:</strong> each caster’s plate bolts through a steel sheet under the frame with four screws.</li>
+            <li><strong>Braking:</strong> a spring-loaded scrub brake on the other pair, described below.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w12"><button type="button" class="shot wide"><img src="../assets/img/cart-underside.webp" alt="The cart from below: four pneumatic casters, the brake lever and crossbar at one end, and the cabinet hung under the frame between the wheels." loading="lazy"></button><figcaption>Underneath: the casters, the brake at the left, and the cabinet between the wheels that the brake had to fit around</figcaption></figure></div>
+      </section>
+      <section class="feature" id="brake" aria-labelledby="brake-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="brake-h">A brake that’s on until you push</h2></div>
+        <div class="prose">
+          <p>We took the idea from the battery cart the team built last year: a brake that a spring holds on, so the cart can’t roll away when nobody is holding it. This one was harder to fit, because a cabinet sits under the middle of the cart between the two pairs of wheels, so the layout had to be different.</p>
+          <ul>
+            <li><strong>At rest, it’s braked.</strong> The push handle is a lever. A spring pulls its bottom end, where a steel crossbar is welded across it, into the back of both tires.</li>
+            <li><strong>Pushing releases it.</strong> To move the cart you push the handle anyway. Squeezing it against the fixed handle swings the crossbar off the tires.</li>
+            <li><strong>The spring is adjustable.</strong> I picked a McMaster-Carr compression spring (9657K553, 48 lbf/in) based on calculations of the force it needed. A nut on the pull rod sets its preload, so the braking force can be tuned once the cart is built.</li>
+            <li><strong>It can’t lock itself.</strong> The pivot sits behind the face of the crossbar, so tire friction pulls the bar in a little when rolling forward and eases it rolling back. It never wedges.</li>
+          </ul>
+        </div>
+        <div class="gallery"><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-rear.webp" alt="The brake end of the cart: the push lever with its T-grip in front of the end panel, the spring under the frame, and the casters." loading="lazy"></button><figcaption>The brake end: the T-grip lever in front of the fixed handle</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-brake-side.webp" alt="Close-up of the lever, the crossbar along the bottom, and the spring on its pull rod between the lever and the hanger." loading="lazy"></button><figcaption>The lever, the crossbar along the bottom and the spring on its pull rod</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-spring.webp" alt="Close-up of the spring and pull rod running from the lever to the hanger, beside a caster." loading="lazy"></button><figcaption>The spring pushes against a hanger under the frame; the nut at its far end sets the preload</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-brake-closeup.webp" alt="Side view of the brake lever, the crossbar at its bottom end and the spring, between the two braked casters." loading="lazy"></button><figcaption>The brake from the side, between the braked casters</figcaption></figure></div>
+        <h3>Design numbers</h3>
+        <p>Calculated from the geometry and the spring rate, to be checked once it’s built. The braking figures assume a friction coefficient of about 0.5, clean steel on dry rubber; wet tires will cut them a lot.</p>
+        <div class="table-scroll">
+          <table class="iter">
+            <thead><tr><th></th><th>Brake on</th><th>Handle squeezed</th></tr></thead>
+            <tbody>
+              <tr><td>Grip travel</td><td>0</td><td>1.5 in</td></tr>
+              <tr><td>Lever rotation</td><td>0</td><td>3.0°</td></tr>
+              <tr><td>Spring length / force</td><td>3.25 in / 84 lb</td><td>2.91 in / 100 lb</td></tr>
+              <tr><td>Force at the grip</td><td>19 lb to start moving it</td><td>22 lb to hold it closed</td></tr>
+              <tr><td>Crossbar to tire</td><td>contact</td><td>about 0.45 in gap</td></tr>
+              <tr><td>Force on the tires, rolling forward / back</td><td>71 / 57 lb</td><td>0</td></tr>
+              <tr><td>Braking force, forward / back</td><td>35 / 29 lb</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>That’s enough to hold a 500 lb cart on about a 7% slope. The preload nut can add about 25% more before the spring gets near its limit.</p>
+      </section>
+      <section class="feature" id="drawings" aria-labelledby="drawings-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="drawings-h">Brake drawings</h2></div>
+        <div class="prose">
+          <p>Dimensions in inches. P is the lever pivot, C where the crossbar meets the tire, O the axle. Numbered parts: 1 lever, 2 crossbar, 9 spring, 10 pull rod, 11 spring seats, 12 preload nut, 13 hanger, 14 rear nut, 15 fixed handle, 16 tire, 17 printed angle wedge (it squares the hanger face to the rod, which rises 6.9°).</p>
+        </div>
+        <div class="gallery"><figure class="w6"><button type="button" class="shot plate tall"><img src="../assets/img/cart-dwg-side.webp" alt="Drawing, side elevation: the lever pivots under the frame, 29 in from pivot to grip and 8.64 in from pivot to the tire contact; the spring rod is 6.5 in below the pivot." loading="lazy"></button><figcaption>Side elevation. Dashed blue is the lever squeezed (brake off)</figcaption></figure><figure class="w6"><button type="button" class="shot plate"><img src="../assets/img/cart-dwg-section.webp" alt="Drawing, side section on the cart centerline: the pull rod runs from the lever through the hanger, with the spring ahead of the hanger." loading="lazy"></button><figcaption>Section on the centerline, tire removed</figcaption></figure><figure class="w12"><button type="button" class="shot plate"><img src="../assets/img/cart-dwg-spring.webp" alt="Drawing, section along the pull rod: the spring between two seats, 3.25 in long with the brake on and 2.91 in squeezed." loading="lazy"></button><figcaption>The spring and pull rod. The spring is 3.25 in long with the brake on and 2.91 in squeezed</figcaption></figure></div>
+      </section>
+      <section class="feature" id="cad" aria-labelledby="cad-h">
+        <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="cad-h">Learning SolidWorks configurations</h2></div>
+        <div class="prose">
+          <p>I used the brake to start learning configuration tables and global variables in SolidWorks, on the way to a SolidWorks professional certification. The spring has a configuration table with three states, so the assembly can be checked at both extremes of the load case and in between:</p>
+          <ul>
+            <li><strong>Braked:</strong> the spring at its preloaded length, crossbar on the tires.</li>
+            <li><strong>Free:</strong> the spring uncompressed.</li>
+            <li><strong>Squeezed:</strong> the handle pushed in against the fixed handle, brake off. This is the state in the 3D model above.</li>
           </ul>
         </div>
       </section>
@@ -80,7 +134,7 @@
           <ul>
             <li><strong>Design freeze:</strong> done.</li>
             <li><strong>Now:</strong> drawings, a bill of materials and price estimates for manufacturing.</li>
-            <li><strong>Spring 2027:</strong> manufacturing and assembly.</li>
+            <li><strong>Spring 2027:</strong> manufacturing and assembly, then setting the spring preload and checking the brake holds the loaded cart.</li>
           </ul>
         </div>
       </section>
@@ -124,5 +178,6 @@
 </div>
 
 <script src="../js/main.js"></script>
+<script type="module" src="../js/viewer.js"></script>
 </body>
 </html>
