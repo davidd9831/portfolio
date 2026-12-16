@@ -11,7 +11,7 @@ Portfolio Website v2/
 │   ├── chassis.html           ← "Building the Chassis!" (AME26 build, in progress, pinned)
 │   ├── torsion-jig.html       ← AME26 torsional rigidity test jig (labels, see-through chassis outline, test results charts)
 │   ├── competition-cart.html  ← FSAE competition cart drivetrain (in progress)
-│   ├── canopy.html            ← Canopy light fixture, Autodesk LA28-themed contest (with downloads)
+│   ├── canopy.html            ← Canopy light fixture, Autodesk LA28-themed contest (3D model + downloads)
 │   ├── fsae-brake-pedal.html  ← interactive brake pedal (explode, labels, pedal travel)
 │   ├── scorpius.html
 │   ├── hawkbot.html
@@ -28,7 +28,7 @@ Portfolio Website v2/
 │       └── hawkbot.js
 └── assets/
     ├── img/  video/  docs/    ← same images, videos and résumé as before
-    ├── models/                ← the .glb 3D models (unchanged)
+    ├── models/                ← the .glb 3D models (canopy.glb is new)
     └── vendor/three/          ← a copy of three.js r169 (MIT licence), so the site needs no CDN
 ```
 
@@ -122,3 +122,9 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 
 ### Placeholders
 - `assets/img/placeholder-cart.svg` stands in for photos on the competition cart page and card until real images are added.
+
+### Canopy 3D model
+
+- `assets/models/canopy.glb` (about 300 KB) is a simplified copy of the `canopy.glb` you exported from Fusion. Fasteners, splices, the seat and puck hardware and the antenna were removed, every mesh was decimated to roughly 15% of its triangles, and the file is Draco-compressed. It's for looking, not building: the full model is the `.f3d` in `assets/downloads/canopy/`.
+- The parts and labels are in `js/models/canopy.js`. They match the top-level component names from Fusion by how they start (for example `Crown leaves`), so renaming a component in Fusion and re-exporting means updating `prefixes` there.
+- The poster shown before the model loads is `assets/img/canopy-3d.webp`, a screenshot of the viewer.

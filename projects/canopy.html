@@ -151,6 +151,10 @@
       </section>
       <section class="feature" id="anatomy" aria-labelledby="anatomy-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-assembly"></use></svg><h2 id="anatomy-h">Anatomy of the fixture</h2></div>
+        <div class="viewport" id="model" data-viewer="canopy">
+          <div class="vp-stage"><img class="vp-poster" src="../assets/img/canopy-3d.webp" alt="Render of the simplified Canopy model. The interactive 3D model loads here."></div>
+        </div>
+        <p class="vp-caption">A simplified version of the Fusion model: fasteners and small hardware are left out and the shapes are coarser. Drag to rotate. Click a part, or turn on Labels, to see what it does.</p>
         <div class="prose">
           <p>From the ceiling down:</p>
           <ol>
@@ -324,5 +328,6 @@
 </div>
 
 <script src="../js/main.js"></script>
+<script type="module" src="../js/viewer.js"></script>
 </body>
 </html>
