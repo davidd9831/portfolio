@@ -418,7 +418,7 @@
         tip.style.left = x + 'px'; tip.style.top = y + 'px';
       }
       function hide() { tip.hidden = true; }
-      $$('.pt', fig).forEach(function (pt) {
+      $$('.pt[data-tip]', fig).forEach(function (pt) {
         pt.addEventListener('mouseenter', function () { show(pt); });
         pt.addEventListener('focus', function () { show(pt); });
         pt.addEventListener('click', function () { show(pt); });

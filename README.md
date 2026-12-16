@@ -117,7 +117,7 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 - Measurements quoted on the page come from the CAD: weight posts 1.153 m either side of the pivot, and 1.525 m between the front and rear mock upright faces.
 
 ### About the torsion jig results charts
-- The two charts on `projects/torsion-jig.html` are inline SVG drawn from `TR_Testing.xlsx` (loading and unloading dial-indicator readings, plus the FEA values, at 10–175 lb). Each measured point is the average of the loading and unloading readings; the headline numbers compare the slopes of the least-squares lines (FEA vs measured: +1.8% at the front bulkhead corner, −0.2% at the left main hoop termination, using the averages from the test sheet).
+- The two charts on `projects/torsion-jig.html` are inline SVG drawn from `TR_Testing.xlsx`. Each measured point is the average of the loading and unloading readings; the headline numbers compare the slopes of the least-squares lines (FEA vs measured: +1.8% at the front bulkhead corner, −0.2% at the left main hoop termination). **Only the graphs and those results are published:** there is no data table and the points have no hover readouts, on purpose. (The point positions are still in the page source, as with any chart.)
 - If new test data comes in, send it to Claude to redraw the charts; the data table under them shows every number.
 
 ### Placeholders
@@ -133,3 +133,10 @@ The title bar, right-edge links, bottom tabs and help text are repeated in every
 - `assets/models/competition-cart.glb` (about 600 KB) was converted from `Assmebly 2 of ev cart 2 3.STEP` (SolidWorks, Dec 16, 2026) with OpenCascade, then the screws and bolts were removed, the meshes decimated and the file Draco-compressed. The spring was exported in its `Squeezed` configuration, so the model shows the brake released.
 - Parts and labels are in `js/models/competition-cart.js`, matched by the SolidWorks part names (for example `Push Brake Bar`, `configurable spring`). Renaming a part in SolidWorks means updating `prefixes` there.
 - The brake drawings on the page (`cart-dwg-*.webp`) are crops of three views from `Cart brake drawing set.pdf`. The design numbers table comes from the same set; they are calculated, not measured, until the cart is built.
+
+### Search engines and link previews
+
+- `sitemap.xml` lists every page for Google and Bing; `robots.txt` points them to it. **Add a line to `sitemap.xml` whenever you add a project page,** and update `lastmod` when a page changes a lot.
+- `404.html` is shown by GitHub Pages for any address that doesn't exist. It uses absolute paths (`/css/style.css`) because it can be served from any folder. Add new projects to its list too.
+- Link previews (LinkedIn, iMessage, Slack, Discord): each page has `og:image` pointing at a full `https://daviddwyer.org/...` address, because most sites ignore relative paths. The images are 1200 × 630 JPGs in `assets/img/og/`, one per project; the home page uses `assets/img/og-card.png` (name, tagline and a drawing of a race car).
+- The home page also has a `<script type="application/ld+json">` block that tells Google who the site is about (name, school, team, LinkedIn). Keep it in step with the About section.
