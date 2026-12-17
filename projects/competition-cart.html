@@ -67,11 +67,11 @@
       <div>
         <h1>Competition cart</h1>
         <p class="doc-sub">Texas A&amp;M Formula SAE EV · group project <span class="status-chip"><span class="dot" aria-hidden="true"></span>Work in progress</span></p>
-        <p class="doc-lead">A cart for the team to use at competition, designed as a group project and rated for about 500–600 lb. I was in charge of the drivetrain: choosing the wheels, mounting them, and designing the brake, a spring-loaded “dead-man” brake that holds the cart still unless someone is pushing it. The design is frozen, and we’re making the drawings, bill of materials and cost estimates so it can be built in the spring 2027 semester.</p>
+        <p class="doc-lead">This is a cart for the team to use at competition, rated for about 500–600 lb. It’s a group project, and I was in charge of the drivetrain: picking the wheels, figuring out how to mount them, and designing the brake. The brake is spring-loaded, so the cart stays braked unless someone is pushing it. The design is frozen, and now we’re working on drawings, a bill of materials and price estimates so we can build it in the spring 2027 semester.</p>
       </div>
       <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Drivetrain: wheels, mounting &amp; brakes</dd></div><div><dt>Tools</dt><dd>SolidWorks (configurations, global variables)</dd></div><div><dt>Load rating</dt><dd>About 500–600 lb</dd></div><div><dt>Status</dt><dd>Design frozen; drawings and BOM under way; build in spring 2027</dd></div></dl></aside>
     </header>
-      <p class="wip-note" role="note"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span><strong>Work in progress.</strong> The cart is designed but not built yet. Everything below is from the SolidWorks model and the brake drawings; photos and test results will follow once it’s built in spring 2027.</span></p>
+      <p class="wip-note" role="note"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><span><strong>Work in progress.</strong> The cart is designed but not built yet. Everything below comes from the SolidWorks model and the brake drawings. I’ll add photos and test results once we build it in spring 2027.</span></p>
     <div class="viewport" id="model" data-viewer="competition-cart">
       <div class="vp-stage"><img class="vp-poster" src="../assets/img/cart-3d.webp" alt="Render of the competition cart model. The interactive 3D model loads here."></div>
     </div>
@@ -81,9 +81,9 @@
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-gear"></use></svg><h2 id="drivetrain-h">My part: the drivetrain</h2></div>
         <div class="prose">
           <ul>
-            <li><strong>Wheels:</strong> four 10 in pneumatic casters from McMaster-Carr with 4.10/3.50-4 tires. The pair at the front have their own foot brakes.</li>
-            <li><strong>Mounting:</strong> each caster’s plate bolts through a steel sheet under the frame with four screws.</li>
-            <li><strong>Braking:</strong> a spring-loaded scrub brake on the other pair, described below.</li>
+            <li><strong>Wheels:</strong> four 10 in pneumatic casters from McMaster-Carr with 4.10/3.50-4 tires. The front pair have their own foot brakes.</li>
+            <li><strong>Mounting:</strong> each caster plate bolts through a steel sheet under the frame with four screws.</li>
+            <li><strong>Braking:</strong> a spring-loaded brake on the back pair, which is most of what I worked on (below).</li>
           </ul>
         </div>
         <div class="gallery"><figure class="w12"><button type="button" class="shot wide"><img src="../assets/img/cart-underside.webp" alt="The cart from below: four pneumatic casters, the brake lever and crossbar at one end, and the Jackery cabinet hung under the frame between the wheels." loading="lazy"></button><figcaption>Underneath: the casters, the brake at the left, and the Jackery cabinet between the wheels that the brake had to fit around</figcaption></figure></div>
@@ -91,17 +91,18 @@
       <section class="feature" id="brake" aria-labelledby="brake-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="brake-h">A brake that’s on until you push</h2></div>
         <div class="prose">
-          <p>We took the idea from the battery cart the team built last year: a brake that a spring holds on, so the cart can’t roll away when nobody is holding it. This one was harder to fit, because the cabinet for the team’s Jackery power station sits under the middle of the cart between the two pairs of wheels, so the layout had to be different.</p>
+          <p>The inspiration came from the battery cart the team built last year. It also has a spring-loaded brake, where the cart stays braked unless you’re pushing in the handle. This one was a little harder to make, because there’s a cabinet for the team’s Jackery power station sitting in the middle of the bottom, between the two sets of wheels. That put some size constraints on it, so it had to be a little different.</p>
+          <p>What I knew going in was that I wanted pushing the cart and releasing the brake to be the same motion.</p>
           <ul>
-            <li><strong>At rest, it’s braked.</strong> The push handle is a lever. A spring pulls its bottom end, where a 1.25 in square steel crossbar is welded across it, into the back of both tires. The lever is the same 1.25 in tube.</li>
-            <li><strong>Pushing releases it.</strong> To move the cart you push the handle anyway. Squeezing it against the fixed handle swings the crossbar off the tires.</li>
-            <li><strong>The spring is adjustable.</strong> I picked a McMaster-Carr compression spring (9657K553, 48 lbf/in) based on calculations of the force it needed. A nut on the ⅜-16 threaded pull rod sets its preload, so the braking force can be tuned once the cart is built.</li>
-            <li><strong>It can’t lock itself.</strong> The pivot sits behind the face of the crossbar, so tire friction pulls the bar in a little when rolling forward and eases it rolling back. It never wedges.</li>
+            <li><strong>At rest, it’s braked.</strong> The push handle is actually a lever made of 1.25 in square steel tube. In its resting position, the spring pushes a steel crossbar on the bottom of the lever into both tires, which brakes the cart.</li>
+            <li><strong>Pushing releases it.</strong> You’re going to push in on the handle anyway to move the cart. Pushing it in against the fixed handle swings the crossbar off the tires and unbrakes it.</li>
+            <li><strong>The spring is adjustable.</strong> I went with a McMaster-Carr spring (9657K553, 48 lbf/in) that had a good spring constant based on my calculations. You can adjust the base force from the spring with a nut on the ⅜-16 threaded rod, tightening or loosening it depending on how hard you want it to brake.</li>
+            <li><strong>It can’t lock itself.</strong> The pivot sits behind the face of the crossbar, so tire friction pulls the bar in a little when rolling forward and eases off rolling backward. It never wedges.</li>
           </ul>
         </div>
         <div class="gallery"><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-rear.webp" alt="The brake end of the cart: the push lever with its T-grip in front of the end panel, the spring under the frame, and the casters." loading="lazy"></button><figcaption>The brake end: the T-grip lever in front of the fixed handle</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-brake-side.webp" alt="Close-up of the lever, the crossbar along the bottom, and the spring on its pull rod between the lever and the hanger." loading="lazy"></button><figcaption>The lever, the crossbar along the bottom and the spring on its pull rod</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-spring.webp" alt="Close-up of the spring and pull rod running from the lever to the hanger, beside a caster." loading="lazy"></button><figcaption>The spring pushes against a hanger under the frame; the nut at its far end sets the preload</figcaption></figure><figure class="w6"><button type="button" class="shot "><img src="../assets/img/cart-brake-closeup.webp" alt="Side view of the brake lever, the crossbar at its bottom end and the spring, between the two braked casters." loading="lazy"></button><figcaption>The brake from the side, between the braked casters</figcaption></figure></div>
         <h3>Design numbers</h3>
-        <p>Calculated from the geometry and the spring rate, to be checked once it’s built. The braking figures assume a friction coefficient of about 0.5, clean steel on dry rubber; wet tires will cut them a lot.</p>
+        <p>These are calculated from the geometry and spring rate, so we’ll check them once it’s built. The braking numbers assume a friction coefficient of about 0.5 (clean steel on dry rubber). Wet tires will cut that down a lot.</p>
         <div class="table-scroll">
           <table class="iter">
             <thead><tr><th></th><th>Brake on</th><th>Handle squeezed</th></tr></thead>
@@ -116,7 +117,7 @@
             </tbody>
           </table>
         </div>
-        <p>That’s enough to hold a 500 lb cart on about a 7% slope. The preload nut can add about 25% more before the spring gets near its limit.</p>
+        <p>That’s enough to hold a 500 lb cart on about a 7% slope, and the preload nut can add about 25% more before the spring gets near its limit.</p>
       </section>
       <section class="feature" id="drawings" aria-labelledby="drawings-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="drawings-h">Brake drawings</h2></div>
@@ -128,11 +129,11 @@
       <section class="feature" id="cad" aria-labelledby="cad-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="cad-h">Learning SolidWorks configurations</h2></div>
         <div class="prose">
-          <p>I used the brake to start learning configuration tables and global variables in SolidWorks, on the way to a SolidWorks professional certification. The spring has a configuration table with three states, so the assembly can be checked at both extremes of the load case and in between:</p>
+          <p>While learning how to CAD this, I started experimenting with configuration tables and global variables in SolidWorks, on the road to getting a SolidWorks professional certification. The spring has a configuration table that lets you view it in three positions, so you can see the realistic case and both extremes of the load case:</p>
           <ul>
-            <li><strong>Braked:</strong> the spring at its preloaded length, crossbar on the tires.</li>
-            <li><strong>Free:</strong> the spring uncompressed.</li>
-            <li><strong>Squeezed:</strong> the handle pushed in against the fixed handle, brake off. This is the state in the 3D model above.</li>
+            <li><strong>Braked:</strong> the spring at its preloaded length, with the crossbar on the tires.</li>
+            <li><strong>Free:</strong> the spring not compressed at all.</li>
+            <li><strong>Squeezed:</strong> the handle pushed all the way in, brake off. This is the one in the 3D model above.</li>
           </ul>
         </div>
       </section>
@@ -142,8 +143,9 @@
           <ul>
             <li><strong>Design freeze:</strong> done.</li>
             <li><strong>Now:</strong> drawings, a bill of materials and price estimates for manufacturing.</li>
-            <li><strong>Spring 2027:</strong> manufacturing and assembly, then setting the spring preload and checking the brake holds the loaded cart.</li>
+            <li><strong>Spring 2027:</strong> manufacturing and assembly, then setting the spring preload and making sure the brake holds the loaded cart.</li>
           </ul>
+          <p>It’s a fun project, and I’m looking forward to seeing it built.</p>
         </div>
       </section>
     <a class="next-doc" href="fsae-brake-pedal.html">

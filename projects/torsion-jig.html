@@ -68,7 +68,7 @@
       <div>
         <h1>Torsional rigidity test jig</h1>
         <p class="doc-sub">Texas A&amp;M Formula SAE EV, chassis subteam · AME26 chassis</p>
-        <p class="doc-lead">As an apprentice on the Texas A&amp;M Formula SAE EV chassis subteam, I designed a test jig that measures how stiff the AME26 chassis is in torsion, so the team can check its FEA against the real frame. The back of the chassis is anchored into concrete. The front sits on a center pivot with long lever arms, so a weight hung on one side twists the chassis with a known torque. I designed it from scratch in SolidWorks. It’s now built, and we’ve tested the AME26 chassis on it: the team’s FEA matched the measured frame to within 2%.</p>
+        <p class="doc-lead">I designed this jig to measure how stiff the AME26 chassis is in torsion, so we could check our FEA against the real frame. It was my first big assignment as an apprentice on the Texas A&amp;M Formula SAE EV chassis subteam, and I designed it from scratch in SolidWorks. The back of the chassis bolts down to a large steel T-slot platform. The front sits on a center pivot with a long lever arm on each side, so hanging a weight on one side twists the chassis with a known torque. It’s built, we’ve tested AME26 on it, and the FEA came out within 2% of what we measured.</p>
       </div>
       <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Designer (from scratch)</dd></div><div><dt>Tools</dt><dd>SolidWorks</dd></div><div><dt>Assigned</dt><dd>Mid-September 2026</dd></div><div><dt>Status</dt><dd>Built and tested</dd></div><div><dt>Result</dt><dd>FEA within 2% of measured</dd></div></dl></aside>
     </header>
@@ -80,18 +80,18 @@
       <section class="feature" id="purpose" aria-labelledby="purpose-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="purpose-h">Why test it</h2></div>
         <div class="prose">
-          <p><strong>Torsional stiffness</strong> is how much torque it takes to twist one end of the chassis by one degree relative to the other. It’s one of the main numbers a Formula SAE chassis is designed around, and it’s usually predicted with FEA.</p>
-          <p>An FEA result is only as good as its model: how the joints are represented, the tube properties, and above all the boundary conditions. Twisting the real frame by a known amount is the way to find out whether the model can be trusted.</p>
+          <p><strong>Torsional stiffness</strong> is how much torque it takes to twist one end of the chassis one degree relative to the other. We base a lot of our design optimizations off of torsional rigidity, so being able to test it in real life and validate our computer simulations is really important.</p>
+          <p>An FEA is only as good as its setup: how the joints are modeled, the tube properties, and above all the boundary conditions. The only way to know if you can trust it is to twist a real frame by a known amount and compare.</p>
         </div>
       </section>
       <section class="feature" id="how" aria-labelledby="how-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="how-h">How the jig works</h2></div>
         <div class="prose">
           <ul>
-            <li><strong>The rear is held fixed.</strong> A welded steel fixture is anchored into concrete. Its mock uprights, made from water-jetted and welded steel, stand where the rear wheel uprights would be, and the suspension is replaced with rigid parts so the back of the chassis can’t move.</li>
-            <li><strong>The front can only roll.</strong> The front beam rests on a V-shaped pivot at the car’s centerline. Mock uprights on the beam hold the front of the chassis the same way the rear ones do.</li>
-            <li><strong>Weights apply a known torque.</strong> The beam extends past the mock uprights to a post at each end, 1.15 m from the pivot. A weight hung on one post twists the front of the chassis about the pivot with a torque of weight × lever arm.</li>
-            <li><strong>Twist gives the stiffness.</strong> Comparing the applied torque with how far the front rotates relative to the fixed rear gives the torsional stiffness, <em>K = T / θ</em>, which can be compared directly with the FEA prediction.</li>
+            <li><strong>The rear is held fixed.</strong> A welded steel fixture bolts down to a large steel platform with T-slots. Its mock uprights (water-jetted plate, welded together) sit where the rear wheel uprights would be, and the suspension is swapped for rigid links so the back of the chassis can’t move.</li>
+            <li><strong>The front can only roll.</strong> The front beam sits on a V-shaped pivot at the car’s centerline, and mock uprights on the beam hold the front of the chassis the same way the rear ones do.</li>
+            <li><strong>Weights apply a known torque.</strong> The beam sticks out past the mock uprights to a post on each end, 1.15 m from the pivot. Hang a weight on one post and the front of the chassis twists about the pivot with a torque of weight × lever arm.</li>
+            <li><strong>Twist gives the stiffness.</strong> Compare the torque to how far the front rotates relative to the rear and you get the torsional stiffness, <em>K = T / θ</em>, which goes straight up against the FEA number.</li>
           </ul>
         </div>
         <div class="readouts">
@@ -105,18 +105,18 @@
         <div class="table-scroll wide">
           <table class="iter">
             <thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">What it does</th><th scope="col" class="col-3d"><span class="sr-only">3D model</span></th></tr></thead>
-            <tbody><tr><td><span class="balloon-num">1</span></td><td>Rear fixture, welded steel</td><td>Anchored into concrete. Holds the back of the chassis still, with triangular mock uprights where the rear wheel uprights would be.</td><td class="col-3d"><button type="button" class="show3d" data-select-part="rear" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Rear fixture in 3D</span></button></td></tr><tr><td><span class="balloon-num">2</span></td><td>Rear suspension mounts</td><td>Water-jetted face plates and clevis tabs on the mock uprights, where the suspension links connect</td><td class="col-3d"><button type="button" class="show3d" data-select-part="rearMounts" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Rear suspension mounts in 3D</span></button></td></tr><tr><td><span class="balloon-num">3</span></td><td>Front lever beam, welded steel</td><td>Rests on a V-shaped center pivot, with weight posts 1.15 m out on each side</td><td class="col-3d"><button type="button" class="show3d" data-select-part="front" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Front lever beam in 3D</span></button></td></tr><tr><td><span class="balloon-num">4</span></td><td>Front suspension mounts</td><td>The same face plates and clevis tabs, on the mock uprights of the lever beam</td><td class="col-3d"><button type="button" class="show3d" data-select-part="frontMounts" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Front suspension mounts in 3D</span></button></td></tr><tr><td><span class="balloon-num">5</span></td><td>Pivot plate</td><td>The plate the V-shaped pivot sits on</td><td class="col-3d"><button type="button" class="show3d" data-select-part="pivot" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Pivot plate in 3D</span></button></td></tr></tbody>
+            <tbody><tr><td><span class="balloon-num">1</span></td><td>Rear fixture, welded steel</td><td>Bolted to a large T-slot steel platform. Holds the back of the chassis still, with triangular mock uprights where the rear wheel uprights would be.</td><td class="col-3d"><button type="button" class="show3d" data-select-part="rear" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Rear fixture in 3D</span></button></td></tr><tr><td><span class="balloon-num">2</span></td><td>Rear suspension mounts</td><td>Water-jetted face plates and clevis tabs on the mock uprights, where the suspension links connect</td><td class="col-3d"><button type="button" class="show3d" data-select-part="rearMounts" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Rear suspension mounts in 3D</span></button></td></tr><tr><td><span class="balloon-num">3</span></td><td>Front lever beam, welded steel</td><td>Rests on a V-shaped center pivot, with weight posts 1.15 m out on each side</td><td class="col-3d"><button type="button" class="show3d" data-select-part="front" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Front lever beam in 3D</span></button></td></tr><tr><td><span class="balloon-num">4</span></td><td>Front suspension mounts</td><td>The same face plates and clevis tabs, on the mock uprights of the lever beam</td><td class="col-3d"><button type="button" class="show3d" data-select-part="frontMounts" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Front suspension mounts in 3D</span></button></td></tr><tr><td><span class="balloon-num">5</span></td><td>Pivot plate</td><td>The plate the V-shaped pivot sits on</td><td class="col-3d"><button type="button" class="show3d" data-select-part="pivot" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg>Show<span class="sr-only"> Pivot plate in 3D</span></button></td></tr></tbody>
           </table>
         </div>
       </section>
       <section class="feature" id="testing" aria-labelledby="testing-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-photo"></use></svg><h2 id="testing-h">Testing the jig</h2></div>
         <div class="prose">
-          <p>The jig is built, and its first test was the car it was designed for: the AME26 chassis. We compared the measurements with the team’s AME26 FEA, which was done before I joined the team. I computed the results, and my team lead validated them.</p>
+          <p>Once the jig was built, the first chassis on it was the one it was designed for: AME26, last year’s car. We compared our measurements against the AME26 FEA, which was done before I joined the team. I computed the results, and my team lead validated them.</p>
           <ul>
-            <li><strong>Dial indicators</strong> on magnetic bases read the vertical deflection at four points on the frame, including the front bulkhead corner and both main hoop terminations.</li>
-            <li><strong>Weights went on the lever arm in steps</strong> from 10 lb up to 175 lb, then came off in the same steps, with every dial read at each step.</li>
-            <li><strong>Every reading came back to within 0.002 in of zero</strong> once the weights were off, so the frame stayed elastic and nothing in the jig slipped.</li>
+            <li><strong>Dial indicators:</strong> four of them on magnetic bases, reading vertical deflection at four points on the frame, including the front bulkhead corner and both main hoop terminations.</li>
+            <li><strong>Loading in steps:</strong> weights went on the lever arm from 10 lb up to 175 lb, then came back off in the same steps, and we read every dial at each one.</li>
+            <li><strong>Back to zero:</strong> every dial came back to within 0.002 in once the weights were off, so the frame stayed elastic and nothing in the jig slipped.</li>
           </ul>
         </div>
         <div class="gallery"><figure class="w6"><button type="button" class="shot"><img src="../assets/img/tr-test-setup.webp" alt="The AME26 Formula SAE car on the torsion jig, its rear bolted to the fixture and its front on the lever beam" loading="lazy"></button><figcaption>The AME26 car on the jig</figcaption></figure><figure class="w6"><button type="button" class="shot"><img src="../assets/img/tr-rear-upright.webp" alt="Low close-up of the jig’s front pivot: the lever beam under the car rests on the pivot, which sits on the pivot plate" loading="lazy"></button><figcaption>The front pivot: the lever beam rests on it at the car’s centerline, so the front of the chassis can only roll</figcaption></figure></div>
@@ -124,7 +124,7 @@
       <section class="feature" id="results" aria-labelledby="results-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="results-h">Results: FEA vs measured</h2></div>
         <div class="prose">
-          <p>The FEA predicted the deflection at two of the four dial indicators. Each measured point below averages the loading and unloading readings at that weight.</p>
+          <p>The FEA predicted deflection at two of the four dial indicator spots. Each measured point below is the average of the loading and unloading readings at that weight.</p>
         </div>
         <div class="readouts">
           <div class="readout"><b>1.8%</b><span>FEA vs measured stiffness at the front bulkhead corner (slope of the best-fit lines)</span></div>
@@ -221,16 +221,17 @@
           </figure>
         </div>
         <div class="prose">
-          <p>The best-fit lines are what matter for stiffness, and those agree to within 2%. Individual points scatter more than the lines do, as you’d expect from dial indicators read to a thousandth of an inch.</p>
-          <p>So the team’s chassis FEA holds up against a real frame, which matters because the same approach is being used to design the AME27 chassis.</p>
+          <p>The best-fit lines are what matter for stiffness, and they line up within 2%. The individual points bounce around more than the lines do, which is about what you’d expect reading dial indicators to a thousandth of an inch.</p>
+          <p>So the chassis FEA holds up against a real frame. That’s a big deal, because it’s the same approach we’re using to design AME27.</p>
         </div>
         <div class="gallery"><figure class="w4"><button type="button" class="shot tall"><img src="../assets/img/tr-dial-indicator.webp" alt="A dial indicator on a magnetic base, touching a frame tube near the driver’s harness mounts" loading="lazy"></button><figcaption>One of the four dial indicators on the frame</figcaption></figure></div>
       </section>
       <section class="feature" id="status" aria-labelledby="status-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="status-h">Status and next steps</h2></div>
         <div class="prose">
-          <p>We were assigned the jig in mid-September. It’s now built and has passed its first test. Next, this year’s AME27 chassis goes on the same jig once it’s welded in 2027, and its measured stiffness gets checked against the AME27 FEA.</p>
-          <p>This was also my first project in SolidWorks. Before this, I’d used Onshape and Fusion 360.</p>
+          <p>We got assigned the jig in mid-September, and it’s now built and has passed its first test.</p>
+          <p>AME27 won’t be going on a jig for a while. Twisting a chassis in real life always comes with the risk of bending it, which isn’t something you want to do to a brand new car. AME27 will most likely be validated in a couple of years on a similar jig.</p>
+          <p>This was also my first project in SolidWorks. Before this, I’d only used Onshape and Fusion 360.</p>
         </div>
       </section>
 

@@ -68,7 +68,7 @@
       <div>
         <h1>Brake pedal assembly</h1>
         <p class="doc-sub">Texas A&amp;M Formula SAE EV, chassis subteam design challenge</p>
-        <p class="doc-lead">As part of applying to the Texas A&amp;M Formula SAE EV chassis subteam, I designed a complete brake pedal assembly. It uses a machined steel pedal on a floor pivot, a balance bar that slides in a slot in the pedal to drive twin master cylinders, a mechanical over-travel stop, a brake over-travel switch (BOTS), and a line-pressure sensor for the brake system plausibility device (BSPD).</p>
+        <p class="doc-lead">Part of applying to the Texas A&amp;M Formula SAE EV chassis subteam was an individual design challenge: design a complete brake pedal assembly. Mine uses a machined steel pedal on a floor pivot, a balance bar that slides in a slot in the pedal to push twin master cylinders, a mechanical over-travel stop, a brake over-travel switch (BOTS), and a line-pressure sensor for the brake system plausibility device (BSPD).</p>
       </div>
       <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Designer (individual challenge)</dd></div><div><dt>Tools</dt><dd>Fusion 360 CAD + FEA</dd></div><div><dt>Design load</dt><dd>2,000 N on the pedal pad</dd></div><div><dt>Pedal ratio</dt><dd>~6 : 1</dd></div></dl></aside>
     </header>
@@ -80,12 +80,12 @@
       <section class="feature" id="requirements" aria-labelledby="requirements-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="requirements-h">What the pedal has to do</h2></div>
         <div class="prose">
-          <p>A brake pedal has two separate requirements that are easy to mix up:</p>
+          <p>There are really two separate requirements for a brake pedal, and they’re easy to mix up:</p>
           <ul>
-            <li><strong>Structural:</strong> the pedal and its mounts must survive a <strong>2,000 N</strong> force on the pad without failing. That’s the Formula SAE rules load, far more than a driver normally applies.</li>
+            <li><strong>Structural:</strong> the pedal and its mounts must survive a <strong>2,000 N</strong> force on the pad without failing. That’s the Formula SAE rules load, way more than a driver would ever normally push.</li>
             <li><strong>Functional:</strong> a driver must be able to lock the brakes with a comfortable leg force, within a pedal stroke that feels firm and consistent.</li>
           </ul>
-          <p>On top of that, an EV has safety and sensing requirements that tie the pedal into the car’s electronics:</p>
+          <p>On top of that, being an EV adds safety and sensing requirements that tie the pedal into the car’s electronics:</p>
           <ul>
             <li><strong>Two independent hydraulic circuits</strong> (front and rear), so one failure can’t take out all braking</li>
             <li>A <strong>brake over-travel switch (BOTS)</strong> that opens the shutdown circuit if the pedal travels too far, which would mean a hydraulic failure</li>
@@ -103,8 +103,8 @@
           </table>
         </div>
         <div class="prose">
-          <p><strong>The slot linkage.</strong> Instead of a fixed clevis pin, the balance bar’s spherical bearing rides along a slot machined into the pedal near the pivot. Placing the bar close to the pivot sets the ~6:1 ratio. The slot’s length is sized so that the pedal’s full swing translates into the master cylinders’ <strong>1.1 in of travel</strong>.</p>
-          <p><strong>The pedal arm.</strong> The lightening pockets follow the bending moment. The moment is highest at the slot and falls off toward the pad, so the arm keeps the most material where the load is highest and sheds it where it isn’t needed.</p>
+          <p><strong>The slot linkage.</strong> Instead of a fixed clevis pin, the balance bar’s spherical bearing rides along a slot machined into the pedal near the pivot. Putting the bar close to the pivot is what sets the ~6:1 ratio, and I sized the slot’s length so the pedal’s full swing turns into exactly the master cylinders’ <strong>1.1 in of travel</strong>.</p>
+          <p><strong>The pedal arm.</strong> The lightening pockets follow the bending moment. It’s highest at the slot and drops off toward the pad, so I kept the most material where the load is highest and took it out where it isn’t needed.</p>
         </div>
         <div class="gallery"><figure class="w6"><button type="button" class="shot tall plate"><img src="../assets/img/brake-pedal-arm.webp" alt="Pedal arm with pockets and bolted toe pad" loading="lazy"></button><figcaption>Pedal arm: pockets follow the bending moment, and the toe pad bolts on</figcaption></figure><figure class="w6"><button type="button" class="shot tall plate"><img src="../assets/img/brake-iso.webp" alt="Isometric render of the assembly" loading="lazy"></button><figcaption>Balance bar, clevis, and master cylinders on the mounting plate</figcaption></figure></div>
       </section>
@@ -137,7 +137,7 @@
       <section class="feature" id="fea" aria-labelledby="fea-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="fea-h">FEA at 2,000 N</h2></div>
         <div class="prose">
-          <p>I ran static stress analysis in Fusion 360 with the 2,000 N rules load on the pad. Most of the work went into getting the <strong>boundary conditions</strong> right, because they decide whether the peak stress is real or an artifact of how the model is held.</p>
+          <p>I ran a static stress analysis in Fusion 360 with the 2,000 N rules load on the pad. Most of my time went into getting the <strong>boundary conditions</strong> right, because they decide whether the peak stress is real or just a result of how the model is held.</p>
           <ul>
             <li><strong>First model:</strong> the pivot and slot were fixed rigidly. The peak landed right at the pivot, but rigid constraints make a joint stiffer than it really is, so that peak was partly caused by the constraint.</li>
             <li><strong>Improved model:</strong> I added the balance bar so it reacts the load through the slot, like the real linkage. The peak stress <strong>dropped about 6%</strong> and moved off the pivot to where the bending-moment diagram predicts it should be.</li>
@@ -158,7 +158,7 @@
       <section class="feature" id="reflection" aria-labelledby="reflection-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="reflection-h">What I’d do with more time</h2></div>
         <div class="prose">
-          <p>This challenge was <strong>my first time using FEA</strong>, and it had a firm deadline. Most of that time went into learning to set up a trustworthy model: choosing boundary conditions, understanding why a rigid constraint creates a false stress peak, and learning what mesh convergence actually shows. That meant some work I planned didn’t get finished. I’d rather say so here than hide it.</p>
+          <p>This challenge was <strong>my first time using FEA</strong>, and it had a hard deadline. Most of my time went into learning how to set up a model I could trust: picking boundary conditions, understanding why a rigid constraint creates a fake stress peak, and figuring out what mesh convergence actually tells you. So some of the work I planned didn’t get finished, and I’d rather say that here than hide it.</p>
 
           <h3>1 · The FEA isn’t fully converged</h3>
           <p>The original load case converged cleanly: its last mesh refinement changed the peak by only 0.4%. After I improved the boundary conditions, the updated case passed the 5% convergence target, but its stress was still rising with each refinement. It hadn’t leveled off. Given more time, I would:</p>

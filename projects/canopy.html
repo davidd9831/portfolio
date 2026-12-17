@@ -67,7 +67,7 @@
       <div>
         <h1>Canopy: a ceiling light that lights only the seats in use</h1>
         <p class="doc-sub">Personal project · Instructables × Autodesk “Yours for the Making” student contest (LA28 theme) <span class="status-chip"><span class="dot" aria-hidden="true"></span>In progress</span></p>
-        <p class="doc-lead">A single pendant light for shared public rooms. It hangs from one ceiling box, and its 61 mirror leaves fold the light from 69 small LEDs down onto the tables. Radar and thermal sensors, with no cameras, tell it which seats are taken, so it lights only those. I designed the whole fixture on my own, as one parametric model in Autodesk Fusion, from the optics and electronics to an earthquake-ready hang, a bill of materials and costs at volume.</p>
+        <p class="doc-lead">Canopy is a single pendant light for shared public rooms. It hangs from one ceiling box, and its 61 mirror leaves bounce the light from 69 small LEDs down onto the tables. Radar and thermal sensors (no cameras) tell it which seats are taken, so it only lights those. I designed the whole thing solo, as one parametric model in Autodesk Fusion: the optics and electronics, an earthquake-ready hang, a bill of materials, and costs at volume.</p>
       </div>
       <aside class="facts" aria-label="Project details"><p class="facts-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-props"></use></svg>Properties</p><dl><div><dt>Role</dt><dd>Sole designer</dd></div><div><dt>Tools</dt><dd>Autodesk Fusion</dd></div><div><dt>Timeline</dt><dd>October–December 2026</dd></div><div><dt>Model</dt><dd>2,406 features, 784 parameters, 454 joints</dd></div><div><dt>Status</dt><dd>Entered; judging on January 4, 2027. Bench test planned</dd></div></dl></aside>
     </header>
@@ -105,7 +105,7 @@
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="brief-h">The brief and the idea</h2></div>
         <div class="prose">
           <p>The contest asked for furniture, fixtures and equipment for <strong>shared, public, high-use spaces</strong> in a city like Los Angeles: real products that could be <strong>manufactured at scale</strong>, with thought given to materials, cost, sustainability and the full product lifecycle. The brief’s own shorthand was “fixture, not facility”.</p>
-          <p>I chose lighting because every shared room has it, and it’s usually done badly. A typical lounge or reading room is lit evenly from wall to wall, all day, whether one person is in it or forty. The light falls on empty chairs, the downlights sit in people’s line of sight, and when the furniture moves, the lighting doesn’t. Canopy turns that around:</p>
+          <p>I picked lighting because every shared room has it, and it’s usually done pretty badly. A typical lounge or reading room is lit evenly from wall to wall, all day, whether there’s one person in it or forty. The light falls on empty chairs, the downlights sit in people’s line of sight, and when the furniture moves, the lighting doesn’t. Canopy turns that around:</p>
           <ul>
             <li><strong>One fixture, one ceiling box.</strong> No grid of downlights to install, aim or rewire when the room changes.</li>
             <li><strong>Light places, not people.</strong> The light belongs to tables. When someone sits down, the pool on their seat fades up in about a second. When they leave, it holds at 30% for a minute, then fades out. Someone walking through never gets a following spotlight.</li>
@@ -194,7 +194,7 @@
       <section class="feature" id="structure" aria-labelledby="structure-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="structure-h">An earthquake-ready hang</h2></div>
         <div class="prose">
-          <p>Los Angeles is earthquake country, so the hang follows California’s guidance for pendant fixtures (DSA IR 16-9, which applies ASCE 7) and LA’s luminaire-support bulletin.</p>
+          <p>LA is earthquake country, so I designed the hang to follow California’s guidance for pendant fixtures (DSA IR 16-9, which applies ASCE 7) and LA’s luminaire-support bulletin.</p>
           <ul>
             <li><strong>Free to swing.</strong> The three cables carry everything, so Canopy swings as a level parallel pendulum. At 45° it moves 120 mm sideways and rises 50 mm, and the crown still clears the ceiling by 35 mm.</li>
             <li><strong>Sized for the code case</strong> of 1.4 × the weight down and sideways at once: 410 N on the fixture, 137 N per cable. The ropes have a 16× margin and the clamps work at 31% of their rating. The safety cable alone could catch all 410 N with a 5.5× margin.</li>
@@ -207,7 +207,7 @@
       <section class="feature" id="fusion" aria-labelledby="fusion-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg><h2 id="fusion-h">Designing it in Fusion</h2></div>
         <div class="prose">
-          <p>The whole fixture is one parametric Fusion design, driven by the design data through user parameters and the Fusion API.</p>
+          <p>I built the whole fixture as one parametric Fusion design, driven by user parameters and the Fusion API.</p>
           <ul>
             <li><strong>Live aim.</strong> Every leaf is aimed by construction. Change where a leaf should throw its light and the leaf re-tilts, its LED re-aims, and its seat, puck and the plate and disc holes all follow. All 69 land within 0.007° of their design aim.</li>
             <li><strong>Scale:</strong> 2,406 timeline features, 784 user parameters and 454 joints, all healthy.</li>
@@ -219,7 +219,7 @@
       </section>
       <section class="feature" id="making" aria-labelledby="making-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mill"></use></svg><h2 id="making-h">Making it</h2></div>
-        <div class="prose"><p>Designed for ordinary processes and as few unique tools as possible. Everything comes apart with hand tools, and any single LED or mirror leaf comes out with one screw.</p></div>
+        <div class="prose"><p>I designed it around ordinary processes and as few unique tools as possible. Everything comes apart with hand tools, and any single LED or mirror leaf comes out with one screw.</p></div>
         <div class="table-scroll wide">
           <table class="iter">
             <thead><tr><th scope="col">Part</th><th scope="col">Process</th></tr></thead>
@@ -259,7 +259,7 @@
       <section class="feature" id="bench" aria-labelledby="bench-h">
         <div class="feature-head"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-section"></use></svg><h2 id="bench-h">Proving it: the one-pool bench test</h2></div>
         <div class="prose">
-          <p>The core claim is that a leaf on a printed seat puts a predictable pool of light in a predictable place. That can be tested on a bench for about $30: a board stands in for the plate, a printed seat and a mirror cut to the leaf outline go on it, the LED sits 580 mm in front, and a wall 2.08 m away stands in for the table. The test is planned, with these predictions:</p>
+          <p>The whole design depends on one thing: a leaf on a printed seat puts a predictable pool of light in a predictable place. I can test that on a bench for about $30. A board stands in for the plate, a printed seat and a mirror cut to the leaf outline go on it, the LED sits 580 mm in front, and a wall 2.08 m away stands in for the table. The test is planned, and these are my predictions:</p>
         </div>
         <div class="table-scroll wide">
           <table class="iter">
@@ -284,7 +284,7 @@
             <li><strong>Late November:</strong> the complete parametric model, with electronics, wiring, turrets and tier configurations.</li>
             <li><strong>December:</strong> the earthquake-ready hang and load checks, the light simulation, codes, lifecycle and cost at volume, and the renders.</li>
           </ul>
-          <p><strong>Next:</strong> run the bench test and publish predicted vs measured; static-stress and thermal studies in Fusion; flat patterns, sheet nesting and CAM for manufacturing.</p>
+          <p><strong>Next up:</strong> running the bench test and posting predicted vs measured, static-stress and thermal studies in Fusion, and flat patterns, sheet nesting and CAM for manufacturing.</p>
         </div>
       </section>
       <section class="feature" id="downloads" aria-labelledby="downloads-h">

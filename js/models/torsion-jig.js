@@ -23,7 +23,7 @@ export default {
   ],
 
   parts: [
-    { id: 'rear', n: 1, name: 'Rear fixture', spec: 'Welded steel, anchored into concrete', nodes: ['Rear fixture'],
+    { id: 'rear', n: 1, name: 'Rear fixture', spec: 'Welded steel, bolted to a T-slot steel platform', nodes: ['Rear fixture'],
       why: 'Holds the back of the chassis still. Its triangular mock uprights stand where the rear wheel uprights would be.' },
     { id: 'rearMounts', n: 2, name: 'Rear suspension mounts', spec: 'Water-jetted face plates and clevis tabs', nodes: ['Rear mock upright faces'],
       why: 'The suspension links connect here instead of to the wheel uprights. With the suspension made rigid, load goes straight into the chassis.' },
